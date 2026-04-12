@@ -1276,6 +1276,15 @@
       opacity: 1;
     }
 
+    /* Alternating lighter cards */
+    .step:nth-child(even) {
+      background: rgba(255,255,255,.05);
+      border-color: rgba(255,255,255,.12);
+    }
+    .step:nth-child(even)::before {
+      background: linear-gradient(135deg, rgba(255,255,255,.08) 0%, transparent 100%);
+    }
+
     /* All steps equal width */
     .step-1, .step-2, .step-3, .step-4 {
       width: 100%;
