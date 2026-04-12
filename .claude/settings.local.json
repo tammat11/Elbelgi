@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gh api:*)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(npm install:*)",
+      "Bash(npx uipro-cli:*)",
+      "mcp__mcp-registry__suggest_connectors",
+      "Bash(claude mcp:*)",
+      "Bash(python3 /Users/tammat/.claude/skills/ui-ux-pro-max/scripts/search.py \"luxury fashion atelier sewing boutique catalog editorial\" --design-system -p \"Elbelgi Atelier\")",
+      "Bash(python3 /Users/tammat/.claude/skills/ui-ux-pro-max/scripts/search.py \"fashion boutique sewing atelier catalog\" --domain typography)",
+      "Bash(python3 /Users/tammat/.claude/skills/ui-ux-pro-max/scripts/search.py \"luxury editorial fashion\" --domain style)",
+      "Bash(python3 /Users/tammat/.claude/skills/ui-ux-pro-max/scripts/search.py \"bespoke men suits tailor luxury menswear MTM\" --design-system -p \"Elbelgi Bespoke\")",
+      "mcp__magic__21st_magic_component_inspiration",
+      "mcp__Claude_Preview__preview_start"
+    ]
+  }
+}

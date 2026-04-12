@@ -1,0 +1,95 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - link "ELBELGI.QZ Home" [ref=e4] [cursor=pointer]:
+      - /url: "#top"
+      - generic [ref=e6]: ELBELGI.QZ
+    - link "Instagram" [ref=e7] [cursor=pointer]:
+      - /url: https://www.instagram.com/elbelgi.qz/
+  - main [ref=e8]:
+    - generic [ref=e9]:
+      - generic [ref=e10]:
+        - paragraph [ref=e11]: Instagram-first landing page
+        - heading "Визуальный проект, который цепляет с первого экрана и ведет людей прямо в elbelgi.qz" [level=1] [ref=e12]:
+          - text: Визуальный проект, который цепляет с первого экрана и ведет людей прямо в
+          - generic [ref=e13]: elbelgi.qz
+        - paragraph [ref=e14]: Этот сайт можно использовать как красивую посадочную страницу для шапки профиля, рекламы, сторис и прямых переходов. Никакой душной корпоративщины, только характер, эстетика и понятный путь к действию.
+        - generic [ref=e15]:
+          - link "Перейти в Instagram" [ref=e16] [cursor=pointer]:
+            - /url: https://www.instagram.com/elbelgi.qz/
+          - link "Связаться" [ref=e17] [cursor=pointer]:
+            - /url: "#contact"
+        - list "Ключевые преимущества" [ref=e18]:
+          - listitem [ref=e19]: Адаптивный дизайн для телефона и десктопа
+          - listitem [ref=e20]: Подходит как link-in-bio страница
+          - listitem [ref=e21]: Легко заменить тексты, фото и офферы
+      - generic [ref=e22]:
+        - generic [ref=e29]: elbelgi.qz
+        - generic [ref=e37]:
+          - strong [ref=e38]: "01"
+          - generic [ref=e39]: Один ясный стиль вместо визуального бардака
+        - paragraph [ref=e41]: Сделано так, чтобы страницу хотелось не просто открыть, а залипнуть.
+    - generic [ref=e42]:
+      - generic [ref=e43]:
+        - paragraph [ref=e44]: О проекте
+        - heading "Страница, которая продолжает настроение Instagram, а не убивает его" [level=2] [ref=e45]
+      - generic [ref=e46]:
+        - article [ref=e47]:
+          - heading "Упакованный образ" [level=3] [ref=e48]
+          - paragraph [ref=e49]: Сайт поддерживает ощущение аккуратного, живого и современного бренда. Здесь легко рассказать о продукте, подходе, визуальном вкусе и том, почему к вам хочется вернуться.
+        - article [ref=e50]:
+          - heading "Быстрый путь к действию" [level=3] [ref=e51]
+          - paragraph [ref=e52]: "Без долгих поисков: посетитель сразу понимает, кто вы, что предлагаете и куда нажать, чтобы написать, заказать или перейти в профиль."
+        - article [ref=e53]:
+          - heading "Готовность к росту" [level=3] [ref=e54]
+          - paragraph [ref=e55]: Структура уже готова под добавление каталога, отзывов, прайса, форм заявок, WhatsApp, Telegram и любых других точек входа.
+    - generic [ref=e56]:
+      - generic [ref=e57]:
+        - paragraph [ref=e58]: Почему это работает
+        - heading "Сайт держит внимание, а не выглядит как очередной бездушный шаблон" [level=2] [ref=e59]
+      - generic [ref=e60]:
+        - article [ref=e61]:
+          - generic [ref=e62]: "01"
+          - generic [ref=e63]:
+            - heading "Сильный первый экран" [level=3] [ref=e64]
+            - paragraph [ref=e65]: Крупная типографика, насыщенный фон и понятный оффер сразу задают впечатление о бренде.
+        - article [ref=e66]:
+          - generic [ref=e67]: "02"
+          - generic [ref=e68]:
+            - heading "Редакционный вайб" [level=3] [ref=e69]
+            - paragraph [ref=e70]: Комбинация выразительного шрифта и строгой сетки делает страницу визуально дороже и интереснее.
+        - article [ref=e71]:
+          - generic [ref=e72]: "03"
+          - generic [ref=e73]:
+            - heading "Простая кастомизация" [level=3] [ref=e74]
+            - paragraph [ref=e75]: Тексты и блоки легко заменить под ваш реальный ассортимент, услуги, меню, кейсы или прайс.
+    - generic [ref=e76]:
+      - generic [ref=e77]:
+        - paragraph [ref=e78]: Контент-потоки
+        - heading "Можно быстро разложить, что именно вы показываете людям" [level=2] [ref=e79]
+      - generic [ref=e80]:
+        - article [ref=e81]:
+          - paragraph [ref=e82]: Формат 01
+          - heading "Анонсы, новинки, спецпредложения" [level=3] [ref=e83]
+          - paragraph [ref=e84]: Выделите продукты, сезонные запуски, лимитки или самые выгодные предложения в удобном формате.
+        - article [ref=e85]:
+          - paragraph [ref=e86]: Формат 02
+          - heading "Отзывы и доверие" [level=3] [ref=e87]
+          - paragraph [ref=e88]: Покажите, почему вам уже доверяют, и снимите возражения до диалога.
+        - article [ref=e89]:
+          - paragraph [ref=e90]: Формат 03
+          - heading "История бренда" [level=3] [ref=e91]
+          - paragraph [ref=e92]: Коротко объясните идею, настроение и отличие от других.
+        - article [ref=e93]:
+          - paragraph [ref=e94]: Формат 04
+          - heading "Прямые ссылки" [level=3] [ref=e95]
+          - paragraph [ref=e96]: Instagram, WhatsApp, Telegram, карта, прайс и форма заявки в одном месте.
+    - generic [ref=e98]:
+      - generic [ref=e99]:
+        - paragraph [ref=e100]: Контакт
+        - heading "Хотите, чтобы человек сразу дошел до сообщения или заказа?" [level=2] [ref=e101]
+        - paragraph [ref=e102]: Эта посадочная уже готова быть промежуточной точкой между рекламой, соцсетями и живым контактом с вами.
+      - generic [ref=e103]:
+        - link "Открыть профиль" [ref=e104] [cursor=pointer]:
+          - /url: https://www.instagram.com/elbelgi.qz/
+        - link "hello@elbelgi.qz" [ref=e105] [cursor=pointer]:
+          - /url: mailto:hello@elbelgi.qz
