@@ -15,7 +15,8 @@
       "mcp__magic__21st_magic_component_inspiration",
       "mcp__Claude_Preview__preview_start",
       "Bash(git -C /Users/tammat/Documents/elbelgi.qz add -A)",
-      "Bash(git -C /Users/tammat/Documents/elbelgi.qz commit -m 'Fix broken word wrapping in contact section:*)"
+      "Bash(git -C /Users/tammat/Documents/elbelgi.qz commit -m 'Fix broken word wrapping in contact section:*)",
+      "Bash(curl -s http://localhost:8321/)"
     ]
   }
 }
