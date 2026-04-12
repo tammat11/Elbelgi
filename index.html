@@ -957,47 +957,56 @@
       line-height: 2.1; color: var(--muted); max-width: 32rem;
     }
 
-    .swatch-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      grid-auto-rows: 200px;
-      gap: 2px;
-      background: transparent;
-      border: none;
+    .fabrics-carousel {
+      display: flex;
+      gap: 3rem;
+      flex-wrap: wrap;
+      justify-content: flex-start;
+      align-items: flex-start;
     }
 
-    .swatch {
-      position: relative; overflow: hidden;
+    .carousel-slide {
+      flex: 0 0 calc(33.333% - 2rem);
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .slide-swatch {
+      width: 100%;
+      aspect-ratio: 1;
+      border: 1px solid rgba(255,255,255,.1);
+      overflow: hidden;
       cursor: pointer;
-      transition: all .6s cubic-bezier(.25,.46,.45,.94);
-      border: 1px solid rgba(255,255,255,.05);
-      background: var(--card);
+      transition: all .4s cubic-bezier(.25,.46,.45,.94);
     }
-    .swatch:hover {
-      border-color: rgba(196,162,74,.3);
-      transform: translateY(-6px);
-      box-shadow: 0 8px 16px rgba(196,162,74,.05);
-    }
-
-    /* Masonry positioning */
-    .swatch-1 {
-      grid-column: 1;
-      grid-row: 1;
-    }
-    .swatch-2 {
-      grid-column: 2 / 4;
-      grid-row: 1 / 3;
-    }
-    .swatch-3 {
-      grid-column: 1;
-      grid-row: 2;
+    .slide-swatch:hover {
+      border-color: rgba(196,162,74,.4);
+      transform: translateY(-4px);
+      box-shadow: 0 6px 12px rgba(196,162,74,.08);
     }
 
     .swatch-bg {
       width: 100%; height: 100%;
       transition: transform .5s cubic-bezier(.25,.46,.45,.94);
     }
-    .swatch:hover .swatch-bg { transform: scale(1.08); }
+    .slide-swatch:hover .swatch-bg { transform: scale(1.08); }
+
+    .slide-info {
+      padding: 0;
+    }
+    .slide-info h3 {
+      font-size: .9rem;
+      font-weight: 500;
+      letter-spacing: .05em;
+      color: var(--white);
+      margin: 0 0 .5rem 0;
+    }
+    .slide-info p {
+      font-size: .8rem;
+      color: var(--muted);
+      margin: 0;
+    }
 
     .sw-1 {
       background: #1A1510;
@@ -1036,45 +1045,6 @@
           transparent 1px, transparent 4px);
     }
 
-    .swatch-overlay {
-      position: absolute; bottom: 0; left: 0; right: 0;
-      padding: 1.5rem;
-      background: linear-gradient(to top, rgba(0,0,0,.95) 0%, rgba(0,0,0,.5) 100%);
-      display: flex;
-      flex-direction: column;
-      gap: .3rem;
-      opacity: 0;
-      transition: opacity .5s cubic-bezier(.25,.46,.45,.94);
-      transform: translateY(10px);
-    }
-    .swatch:hover .swatch-overlay {
-      opacity: 1;
-      transform: translateY(0);
-    }
-
-    .swatch-label-name {
-      font-size: .55rem; font-weight: 500; letter-spacing: .15em;
-      text-transform: uppercase; color: var(--white);
-      display: block;
-      transition: color .4s cubic-bezier(.25,.46,.45,.94);
-    }
-    .swatch:hover .swatch-label-name {
-      color: var(--gold);
-    }
-    .swatch-country {
-      font-size: .5rem; font-weight: 400; letter-spacing: .1em;
-      color: rgba(196,162,74,.8);
-      transition: color .4s cubic-bezier(.25,.46,.45,.94);
-    }
-    .swatch:hover .swatch-country {
-      color: var(--gold);
-    }
-    .swatch-premium {
-      font-size: .6rem; font-weight: 600; letter-spacing: .2em;
-      color: var(--gold);
-      text-transform: uppercase;
-      text-shadow: 0 0 20px rgba(196,162,74,.4);
-    }
 
     /* ── TAILOR STORY (GSAP Pinned) ────── */
     .tailor-story {
@@ -1745,21 +1715,6 @@
     }
     .cc:hover .c-link::before {
       transform: scaleX(1);
-    }
-
-    /* ── ENHANCED SWATCH EFFECTS ──────── */
-    .swatch {
-      transition: all .3s cubic-bezier(.16,1,.3,1);
-      box-shadow: inset 0 0 0 0px rgba(196,162,74,0);
-    }
-    .swatch:hover {
-      box-shadow: inset 0 0 0 2px rgba(196,162,74,.15);
-      transform: scale(1.02);
-    }
-
-    .swatch-label {
-      transition: all .4s cubic-bezier(.16,1,.3,1);
-      backdrop-filter: blur(8px);
     }
 
     /* ── ENHANCED STEP EFFECTS ────────── */
@@ -2450,34 +2405,39 @@
 
 <!-- FABRICS -->
 <section class="fabrics" id="fabrics" aria-labelledby="fabrics-h">
-  <div class="swatch-grid reveal" aria-hidden="true">
-    <!-- Swatch 1: Small (Италия - Шерсть) -->
-    <div class="swatch swatch-1">
-      <div class="swatch-bg sw-1"></div>
-      <div class="swatch-overlay">
-        <span class="swatch-country">🇮🇹 Италия</span>
-        <span class="swatch-label-name">Шерсть chalk stripe</span>
+  <div class="fabrics-carousel reveal">
+    <!-- Slide 1: Твид -->
+    <div class="carousel-slide">
+      <div class="slide-swatch">
+        <div class="swatch-bg sw-1"></div>
+      </div>
+      <div class="slide-info">
+        <h3>Шерсть chalk stripe</h3>
+        <p>🇮🇹 Италия</p>
       </div>
     </div>
 
-    <!-- Swatch 2: Large (Италия - Твид) — tall & wide -->
-    <div class="swatch swatch-2">
-      <div class="swatch-bg sw-2"></div>
-      <div class="swatch-overlay">
-        <span class="swatch-country">🇮🇹 Италия</span>
-        <span class="swatch-label-name">Шерсть pinstripe</span>
+    <!-- Slide 2: Pinstripe -->
+    <div class="carousel-slide">
+      <div class="slide-swatch">
+        <div class="swatch-bg sw-2"></div>
+      </div>
+      <div class="slide-info">
+        <h3>Шерсть pinstripe</h3>
+        <p>🇮🇹 Италия</p>
       </div>
     </div>
 
-    <!-- Swatch 3: Small (Англия/Дубай - Твид) -->
-    <div class="swatch swatch-3">
-      <div class="swatch-bg sw-3"></div>
-      <div class="swatch-overlay">
-        <span class="swatch-country">🌍 Англия · Дубай</span>
-        <span class="swatch-label-name">Твид herringbone</span>
+    <!-- Slide 3: Herringbone -->
+    <div class="carousel-slide">
+      <div class="slide-swatch">
+        <div class="swatch-bg sw-3"></div>
+      </div>
+      <div class="slide-info">
+        <h3>Твид herringbone</h3>
+        <p>🌍 Англия · Дубай</p>
       </div>
     </div>
-
   </div>
 
   <div class="reveal reveal-delay-2">
@@ -2748,19 +2708,7 @@
 
   const mm = gsap.matchMedia();
   mm.add("(min-width: 769px)", () => {
-    // 2. Parallax fading on fabric swatches
-    gsap.fromTo('.swatch', 
-      { y: 60, opacity: 0 },
-      { 
-        y: 0, opacity: 1, stagger: 0.1, duration: 1, ease: 'power2.out',
-        scrollTrigger: {
-          trigger: '.fabrics',
-          start: "top 75%"
-        }
-      }
-    );
-
-    // 3. Process Section - Horizontal Pinned Scroll
+    // Process Section - Horizontal Pinned Scroll
     const processSection = document.querySelector('.process');
     const stepsContainer = document.querySelector('.steps');
     let getScrollAmount = () => stepsContainer.scrollWidth - window.innerWidth;

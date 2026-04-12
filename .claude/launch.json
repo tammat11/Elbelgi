@@ -3,9 +3,10 @@
   "configurations": [
     {
       "name": "elbelgi",
-      "runtimeExecutable": "python3",
-      "runtimeArgs": ["-m", "http.server", "8321"],
-      "port": 8321
+      "runtimeExecutable": "bash",
+      "runtimeArgs": ["-c", "cd /Users/tammat/Documents/elbelgi.qz && python3 -m http.server ${PORT:-8321}"],
+      "port": 8321,
+      "autoPort": true
     }
   ]
 }
