@@ -2872,24 +2872,6 @@
       }
     });
 
-    // Rotate the step number when active
-    const stepNum = step.querySelector('.step-num');
-    if (stepNum) {
-      gsap.to(stepNum, {
-        rotation: 360,
-        duration: 4,
-        repeat: -1,
-        ease: 'none',
-        scrollTrigger: {
-          trigger: step,
-          start: 'top 70%',
-          onEnter: () => {
-            // Start rotation when step becomes active
-            gsap.to(stepNum, { rotation: 360, duration: 4, repeat: -1, ease: 'none' });
-          }
-        }
-      });
-    }
   });
 
   // 5. Footer Reveal CSS Parallax
