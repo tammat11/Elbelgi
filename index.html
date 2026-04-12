@@ -147,11 +147,13 @@
 
     /* ── HERO ──────────────────────────── */
     .hero {
-      min-height: 100svh;
+      min-height: auto;
+      height: auto;
       position: relative;
       overflow: hidden;
       display: flex;
       align-items: flex-end;
+      padding: 8rem 0 6rem 0;
     }
 
     /* Cinematic photo background */
@@ -198,7 +200,7 @@
       display: flex;
       flex-direction: column;
       justify-content: flex-end;
-      padding: 10rem 3rem 6rem;
+      padding: 2rem 3rem;
       position: relative;
       z-index: 2;
       max-width: 700px;
@@ -688,7 +690,6 @@
     .fab-mtm {
       background: #0C1620;
       background-image:
-        radial-gradient(ellipse at 30% 70%, rgba(30,60,90,.8) 0%, transparent 60%),
         repeating-linear-gradient(0deg,
           transparent 0px, transparent 14px,
           rgba(150,180,220,.08) 14px, rgba(150,180,220,.08) 15px);
@@ -743,13 +744,8 @@
 
     /* Gold sheen highlight */
     .ci-inner::after {
-      content: '';
-      position: absolute; inset: 0;
-      background: radial-gradient(ellipse at 80% 20%,
-        rgba(196,162,74,.1) 0%, transparent 60%);
-      transition: opacity .4s;
+      display: none;
     }
-    .cc:hover .ci-inner::after { opacity: .6; }
 
     /* Card label band (visible on hover) */
     .ci-band {
@@ -1665,17 +1661,7 @@
       to { transform: scaleX(1); }
     }
 
-    /* Enhanced button glow on hover */
-    .btn-gold::after {
-      content: '';
-      position: absolute;
-      inset: 0;
-      border-radius: inherit;
-      background: radial-gradient(circle at 30% 30%, rgba(255,255,255,.2) 0%, transparent 70%);
-      opacity: 0;
-      transition: opacity .3s;
-    }
-    .btn-gold:hover::after { opacity: 1; }
+    /* Button glow removed */
 
     /* ── FOOTER ────────────────────────── */
     footer {
@@ -1878,21 +1864,7 @@
       filter: grayscale(0%) contrast(1.15) brightness(1.08) drop-shadow(0 8px 16px rgba(196,162,74,.25));
     }
 
-    /* ── ENHANCED GLOW ANIMATIONS (PRIORITY 3) ──── */
-
-    /* Process Step pulsing glow animation */
-    @keyframes pulseGlow {
-      0%, 100% {
-        box-shadow: 0 0 20px rgba(196,162,74,.3);
-      }
-      50% {
-        box-shadow: 0 0 40px rgba(196,162,74,.6), 0 0 60px rgba(196,162,74,.3);
-      }
-    }
-
-    .step.active .step-num {
-      animation: pulseGlow 2.5s ease-in-out infinite;
-    }
+    /* ── GLOW ANIMATIONS REMOVED ──── */
 
     /* Process step content glow on hover */
     .step-content {
