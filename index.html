@@ -1,0 +1,2995 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ELBELGI — Bespoke Портной · Алматы</title>
+  <meta name="description" content="Ателье индивидуального пошива мужских костюмов. MTM и Bespoke. Ткани из Италии и Дубая. Асет Айманов, Алматы.">
+  
+  <!-- SEO & Open Graph -->
+  <meta property="og:title" content="ELBELGI — Bespoke Портной · Алматы">
+  <meta property="og:description" content="Ателье индивидуального пошива мужских костюмов. MTM и Bespoke. Ткани из Италии и Дубая.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://elbelgi.qz">
+  <meta name="twitter:card" content="summary_large_image">
+  
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>✂️</text></svg>">
+  
+  <!-- JSON-LD Structured Data for Local Business -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "ELBELGI",
+    "description": "Ателье индивидуального пошива мужских костюмов. MTM и Bespoke. Ткани из Италии и Дубая.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Шарипова 100",
+      "addressLocality": "Алматы",
+      "addressCountry": "KZ"
+    },
+    "telephone": "+77762110020"
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --black:    #080705;
+      --ink:      #0E0C09;
+      --dark:     #141210;
+      --card:     #181512;
+      --mid:      #282420;
+      --stone:    #44403C;
+      --muted:    #78716C;
+      --soft:     #A8A29E;
+      --linen:    #C9C3BC;
+      --cream:    #F0EBE2;
+      --gold:     #FFFFFF;
+      --gold-lt:  #F5F5F5;
+      --gold-dk:  #D0D0D0;
+      --white:    #FAF8F4;
+
+      --serif: 'Cormorant', Georgia, serif;
+      --sans:  'Montserrat', system-ui, sans-serif;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--black);
+      color: var(--cream);
+      font-family: var(--sans);
+      font-weight: 300;
+      font-size: 15px;
+      line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ── GRAIN OVERLAY ─────────────────── */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 9999;
+      opacity: .45;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23g)' opacity='.07'/%3E%3C/svg%3E");
+      background-repeat: repeat;
+      background-size: 180px 180px;
+      mix-blend-mode: overlay;
+    }
+
+    /* ── SCROLL REVEAL ─────────────────── */
+    .reveal {
+      opacity: 0;
+      transform: translateY(36px);
+      transition: opacity .8s cubic-bezier(.16,1,.3,1), transform .8s cubic-bezier(.16,1,.3,1);
+    }
+    .reveal.visible { opacity: 1; transform: none; }
+    .reveal-delay-1 { transition-delay: .1s; }
+    .reveal-delay-2 { transition-delay: .2s; }
+    .reveal-delay-3 { transition-delay: .3s; }
+    .reveal-delay-4 { transition-delay: .4s; }
+
+    /* ── NAV ───────────────────────────── */
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1.75rem 3rem;
+      transition: background .4s ease, backdrop-filter .4s ease;
+    }
+    nav.scrolled {
+      background: rgba(8,7,5,.9);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--mid);
+    }
+
+    .nav-logo {
+      font-family: var(--serif);
+      font-size: 1rem;
+      font-weight: 500;
+      letter-spacing: .5em;
+      text-transform: uppercase;
+      color: var(--cream);
+      text-decoration: none;
+    }
+
+    .nav-links {
+      display: flex; gap: 2.5rem; list-style: none;
+    }
+    .nav-links a {
+      font-size: .58rem; font-weight: 500; letter-spacing: .22em;
+      text-transform: uppercase; color: var(--muted);
+      text-decoration: none; transition: color .2s;
+    }
+    .nav-links a:hover { color: var(--cream); }
+
+    .nav-wa {
+      display: flex; align-items: center; gap: .6rem;
+      font-size: .58rem; font-weight: 600; letter-spacing: .2em;
+      text-transform: uppercase; color: var(--gold);
+      text-decoration: none; transition: color .2s;
+    }
+    .nav-wa:hover { color: var(--gold-lt); }
+    .nav-wa svg { width: 14px; height: 14px; }
+
+    /* ── HERO ──────────────────────────── */
+    .hero {
+      min-height: 100svh;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      align-items: flex-end;
+    }
+
+    /* Cinematic photo background */
+    .hero-photo {
+      position: absolute; inset: 0;
+      width: 100%; height: 100%;
+      object-fit: cover; object-position: center 20%;
+      animation: heroPhotoReveal 1.8s cubic-bezier(.16,1,.3,1) both;
+    }
+    @keyframes heroPhotoReveal {
+      from { opacity: 0; transform: scale(1.06); }
+      to   { opacity: 1; transform: scale(1); }
+    }
+
+    /* Cinematic gradient overlay */
+    .hero-overlay {
+      position: absolute; inset: 0;
+      background:
+        linear-gradient(to top,
+          rgba(8,7,5,.96) 0%,
+          rgba(8,7,5,.7) 40%,
+          rgba(8,7,5,.2) 70%,
+          rgba(8,7,5,.1) 100%),
+        linear-gradient(to right,
+          rgba(8,7,5,.5) 0%,
+          transparent 60%);
+    }
+
+    /* Animated gold line on load */
+    .hero-line {
+      position: absolute;
+      bottom: 0; left: 0;
+      width: 100%; height: 1px;
+      background: linear-gradient(90deg, transparent 0%, var(--gold) 50%, transparent 100%);
+      transform: scaleX(0);
+      transform-origin: left;
+      animation: drawLine 1.4s 1s cubic-bezier(.16,1,.3,1) forwards;
+    }
+    @keyframes drawLine {
+      to { transform: scaleX(1); }
+    }
+
+    .hero-left {
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 10rem 3rem 6rem;
+      position: relative;
+      z-index: 2;
+      max-width: 700px;
+      width: 100%;
+    }
+
+    /* Big background watermark */
+    .hero-bg-word {
+      position: absolute;
+      bottom: -1rem; left: -1rem;
+      font-family: var(--serif);
+      font-size: clamp(10rem, 18vw, 22rem);
+      font-weight: 600;
+      line-height: 1;
+      letter-spacing: -.04em;
+      color: transparent;
+      -webkit-text-stroke: 1px rgba(196,162,74,.07);
+      user-select: none;
+      pointer-events: none;
+      z-index: 0;
+      white-space: nowrap;
+    }
+
+    .hero-eyebrow {
+      display: flex; align-items: center; gap: 1rem;
+      font-size: .58rem; font-weight: 500; letter-spacing: .3em;
+      text-transform: uppercase; color: var(--gold);
+      margin-bottom: 2.5rem;
+      position: relative; z-index: 2;
+      opacity: 0;
+      animation: fadeUp .8s .4s cubic-bezier(.16,1,.3,1) forwards;
+    }
+    .hero-eyebrow::before {
+      content: '';
+      display: block; width: 2.5rem; height: 1px;
+      background: linear-gradient(90deg, var(--gold-dk), var(--gold));
+    }
+
+    .hero-title {
+      font-family: var(--serif);
+      font-size: clamp(5rem, 10vw, 13rem);
+      font-weight: 300;
+      line-height: .84;
+      letter-spacing: -.03em;
+      color: var(--white);
+      margin-bottom: .75rem;
+      position: relative; z-index: 2;
+      opacity: 0;
+      animation: fadeUp .9s .55s cubic-bezier(.16,1,.3,1) forwards;
+    }
+
+    .hero-title-name {
+      font-family: var(--serif);
+      font-size: clamp(1.2rem, 2.2vw, 2.5rem);
+      font-weight: 300; font-style: italic;
+      color: var(--gold);
+      letter-spacing: .06em;
+      display: block;
+      margin-bottom: 3rem;
+      position: relative; z-index: 2;
+      opacity: 0;
+      animation: fadeUp .8s .7s cubic-bezier(.16,1,.3,1) forwards;
+    }
+
+    .hero-desc {
+      font-size: .68rem; font-weight: 300;
+      line-height: 1.9; letter-spacing: .06em;
+      color: var(--muted);
+      max-width: 22rem; margin-bottom: 3.5rem;
+      position: relative; z-index: 2;
+      opacity: 0;
+      animation: fadeUp .8s .85s cubic-bezier(.16,1,.3,1) forwards;
+    }
+    .hero-desc strong { color: var(--soft); font-weight: 400; }
+
+    .hero-actions {
+      display: flex; align-items: center; gap: 2rem;
+      position: relative; z-index: 2;
+      opacity: 0;
+      animation: fadeUp .8s 1s cubic-bezier(.16,1,.3,1) forwards;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(24px); }
+      to   { opacity: 1; transform: none; }
+    }
+
+    .btn-gold {
+      position: relative;
+      display: inline-flex; align-items: center; gap: .75rem;
+      background: var(--gold); color: var(--black);
+      padding: 1rem 2.2rem;
+      font-size: .58rem; font-weight: 600; letter-spacing: .25em;
+      text-transform: uppercase; text-decoration: none;
+      overflow: hidden; transition: color .3s;
+      cursor: pointer;
+    }
+    .btn-gold::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: var(--gold-lt);
+      transform: translateX(-101%);
+      transition: transform .4s cubic-bezier(.16,1,.3,1);
+    }
+    .btn-gold:hover::before { transform: none; }
+    .btn-gold span { position: relative; z-index: 1; }
+
+    .btn-text {
+      font-size: .58rem; font-weight: 500; letter-spacing: .2em;
+      text-transform: uppercase; color: var(--muted);
+      text-decoration: none; display: flex; align-items: center;
+      gap: .75rem; transition: color .2s; cursor: pointer;
+    }
+    .btn-text:hover { color: var(--cream); }
+    .btn-text::after { content: '↓'; font-size: .85rem; }
+
+    /* hero-right removed — cinematic photo layout */
+
+    /* Gold badge */
+    .hero-badge {
+      position: absolute; bottom: 6rem; right: 4rem;
+      width: 100px; height: 100px;
+      border: 1px solid rgba(196,162,74,.3);
+      border-radius: 50%;
+      display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      gap: .3rem;
+      animation: badgeReveal 1s 1.5s both;
+    }
+    @keyframes badgeReveal {
+      from { opacity: 0; transform: scale(.85); }
+      to   { opacity: 1; transform: none; }
+    }
+    .hero-badge::before {
+      content: '';
+      position: absolute; inset: 7px;
+      border: 1px solid rgba(196,162,74,.12);
+      border-radius: 50%;
+    }
+    .hero-badge-city {
+      font-size: .48rem; font-weight: 500; letter-spacing: .25em;
+      text-transform: uppercase; color: var(--gold); opacity: .7;
+    }
+    .hero-badge-text {
+      font-family: var(--serif); font-size: .75rem; font-weight: 400;
+      color: var(--cream); text-align: center; line-height: 1.3;
+    }
+
+    /* Vertical editorial text */
+    .hero-vert {
+      position: absolute;
+      right: 2rem; top: 50%;
+      transform: translateY(-50%);
+      z-index: 3;
+      writing-mode: vertical-rl;
+      text-orientation: mixed;
+      font-size: .45rem; font-weight: 500;
+      letter-spacing: .3em; text-transform: uppercase;
+      color: rgba(201,195,188,.3);
+      opacity: 0;
+      animation: fadeUp .8s 1.6s cubic-bezier(.16,1,.3,1) forwards;
+    }
+
+    /* Vertical scroll hint */
+    .hero-scroll {
+      position: absolute; bottom: 3rem; left: 3rem;
+      display: flex; flex-direction: column; align-items: center; gap: .75rem;
+      z-index: 3;
+    }
+    .hero-scroll span {
+      font-size: .5rem; font-weight: 500; letter-spacing: .25em;
+      text-transform: uppercase; color: var(--stone);
+      writing-mode: vertical-lr;
+    }
+    .hero-scroll-bar {
+      width: 1px; height: 3.5rem;
+      background: linear-gradient(to bottom, var(--gold-dk), transparent);
+      animation: scrollBar 2s ease-in-out infinite;
+    }
+    @keyframes scrollBar {
+      0%   { transform: scaleY(1); opacity: .4; }
+      50%  { transform: scaleY(1.3); opacity: 1; }
+      100% { transform: scaleY(1); opacity: .4; }
+    }
+
+    /* ── MARQUEE ───────────────────────── */
+    .marquee {
+      border-top: 1px solid var(--mid);
+      border-bottom: 1px solid var(--mid);
+      overflow: hidden;
+      padding: .9rem 0;
+      background: var(--dark);
+    }
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      animation: marquee 20s linear infinite;
+    }
+    .marquee-track:hover { animation-play-state: paused; }
+    @keyframes marquee {
+      from { transform: translateX(0); }
+      to   { transform: translateX(-50%); }
+    }
+    .marquee-item {
+      display: inline-flex; align-items: center;
+      gap: 1.5rem; padding: 0 3rem; white-space: nowrap;
+    }
+    .marquee-item span {
+      font-size: .55rem; font-weight: 500; letter-spacing: .3em;
+      text-transform: uppercase; color: var(--stone);
+    }
+    .marquee-item span.gold { color: var(--gold); }
+    .marquee-dot {
+      width: 3px; height: 3px; background: var(--gold-dk);
+      border-radius: 50%; flex-shrink: 0;
+    }
+
+    /* ── ABOUT ─────────────────────────── */
+    .about {
+      padding: 9rem 3rem;
+      display: grid;
+      grid-template-columns: 1.4fr 1fr;
+      gap: 4rem;
+      align-items: flex-start;
+      border-bottom: 1px solid var(--mid);
+      position: relative;
+    }
+
+    /* Large photo (left side, 70% width) */
+    .about-photo {
+      width: 100%;
+      height: auto;
+      overflow: hidden;
+      position: relative;
+      grid-row: 1 / 3;
+    }
+    .about-photo-clip {
+      width: 100%;
+      height: auto;
+      overflow: hidden;
+      clip-path: polygon(0 0, 100% 0, 90% 100%, 0 100%);
+    }
+    .about-photo-clip img {
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+      display: block;
+      aspect-ratio: 2.5/3;
+      transition: transform .6s cubic-bezier(.25,.46,.45,.94);
+    }
+    .about-photo:hover .about-photo-clip img {
+      transform: scale(1.02);
+    }
+
+    /* Text content (right side, 30% width) */
+    .about-text {
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+    }
+
+    .eyebrow {
+      display: flex; align-items: center; gap: 1rem;
+      font-size: .57rem; font-weight: 500; letter-spacing: .3em;
+      text-transform: uppercase; color: var(--gold);
+      margin-bottom: 2.5rem;
+    }
+    .eyebrow::before {
+      content: '';
+      display: block; width: 2rem; height: 1px;
+      background: linear-gradient(90deg, var(--gold-dk), var(--gold));
+    }
+
+    .about-title {
+      font-family: var(--serif);
+      font-size: clamp(2.2rem, 5vw, 5rem);
+      font-weight: 300; line-height: .98;
+      letter-spacing: -.02em;
+      color: var(--white);
+      max-width: 100%;
+    }
+    .about-title em { font-style: italic; color: var(--gold); }
+
+    /* Stats bar (right side, vertical) */
+    .about-stats {
+      display: flex;
+      flex-direction: column;
+      gap: 2.5rem;
+      padding: 2.5rem 0;
+      border-top: 1px solid rgba(196,162,74,.2);
+      border-bottom: 1px solid rgba(196,162,74,.2);
+    }
+
+    .stat-item {
+      position: relative;
+      padding-left: 0;
+    }
+
+    .stat-num {
+      font-family: var(--serif);
+      font-size: clamp(2rem, 4vw, 3.5rem);
+      font-weight: 300;
+      color: var(--gold);
+      line-height: 1;
+      margin-bottom: .5rem;
+      letter-spacing: -.01em;
+      transition: color .5s cubic-bezier(.25,.46,.45,.94);
+    }
+
+    .stat-label {
+      font-size: .62rem;
+      font-weight: 500;
+      letter-spacing: .15em;
+      text-transform: uppercase;
+      color: var(--muted);
+      line-height: 1.6;
+      transition: color .5s cubic-bezier(.25,.46,.45,.94);
+    }
+
+    .about-stats:hover .stat-num {
+      color: var(--white);
+    }
+
+    .about-stats:hover .stat-label {
+      color: var(--soft);
+    }
+
+    /* Description below photo */
+    .about-desc {
+      grid-column: 1;
+      padding-top: 3rem;
+      border-top: 1px solid rgba(196,162,74,.2);
+    }
+
+    .about-desc p {
+      font-size: .7rem;
+      font-weight: 300;
+      line-height: 1.9;
+      color: var(--muted);
+      margin-bottom: 1.5rem;
+    }
+
+    .about-sig {
+      font-family: var(--serif);
+      font-size: 1.8rem;
+      font-style: italic;
+      font-weight: 300;
+      color: var(--gold);
+      opacity: .6;
+      margin-top: 1rem;
+    }
+
+    /* Quote block (full width, separate section below) */
+    .about-quote-block {
+      background: linear-gradient(135deg, rgba(196,162,74,.08) 0%, rgba(196,162,74,.03) 100%);
+      padding: 6rem 3rem;
+      border-top: 1px solid rgba(196,162,74,.2);
+      border-bottom: 1px solid var(--mid);
+      text-align: center;
+      transition: all .5s cubic-bezier(.25,.46,.45,.94);
+    }
+    .about-quote-block:hover {
+      background: linear-gradient(135deg, rgba(196,162,74,.12) 0%, rgba(196,162,74,.06) 100%);
+      border-top-color: rgba(196,162,74,.3);
+    }
+
+    .about-quote-text {
+      font-family: var(--serif);
+      font-size: clamp(2rem, 4vw, 3.5rem); font-style: italic;
+      font-weight: 300; color: var(--soft);
+      line-height: 1.6;
+      max-width: 60rem;
+      margin: 0 auto;
+      position: relative; z-index: 1;
+      transition: color .5s cubic-bezier(.25,.46,.45,.94);
+    }
+    .about-quote-block:hover .about-quote-text {
+      color: var(--white);
+    }
+    .about-quote-text::before {
+      content: '"';
+      font-size: 5rem; line-height: .5;
+      color: var(--gold-dk); opacity: .4;
+      display: block; margin-bottom: .5rem;
+      font-family: var(--serif);
+    }
+
+    /* ── CATALOG ───────────────────────── */
+    .catalog { border-bottom: 1px solid var(--mid); }
+
+    .catalog-header {
+      padding: 5rem 3rem 4rem;
+      display: flex; align-items: flex-end;
+      justify-content: space-between;
+    }
+
+    .catalog-h2 {
+      font-family: var(--serif);
+      font-size: clamp(3.5rem, 7vw, 9rem);
+      font-weight: 300; line-height: .85;
+      letter-spacing: -.03em; color: var(--white);
+    }
+    .catalog-h2 em { font-style: italic; color: var(--gold); }
+
+    .catalog-sub {
+      font-size: .57rem; font-weight: 500; letter-spacing: .2em;
+      text-transform: uppercase; color: var(--stone);
+    }
+
+    /* Grid */
+    .cat-grid {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 1px;
+      background: var(--mid);
+      border-top: 1px solid var(--mid);
+    }
+
+    /* ─ Card base ─ */
+    .cc {
+      background: var(--card);
+      position: relative;
+      cursor: pointer;
+      transition: background .25s;
+      overflow: visible; /* for corner squares */
+    }
+    .cc:hover { background: #1C1916; }
+
+    /* Corner squares on hover */
+    .cc::before, .cc::after,
+    .cc .cb, .cc .cd {
+      content: '';
+      position: absolute;
+      width: 7px; height: 7px;
+      background: var(--gold);
+      opacity: 0;
+      transition: opacity .2s;
+      z-index: 20; pointer-events: none;
+    }
+    .cc::before  { top: -1px;    left: -1px; }
+    .cc::after   { top: -1px;    right: -1px; }
+    .cc .cb      { bottom: -1px; left: -1px; }
+    .cc .cd      { bottom: -1px; right: -1px; }
+    .cc:hover::before, .cc:hover::after,
+    .cc:hover .cb, .cc:hover .cd { opacity: 1; }
+
+    /* Sizes */
+    .cc-hero    { grid-column: span 7; }
+    .cc-side    { grid-column: span 5; }
+    .cc-third   { grid-column: span 4; }
+    .cc-half    { grid-column: span 6; }
+    .cc-quote   { grid-column: span 5; }
+    .cc-wide    { grid-column: span 8; }
+
+    /* Image block */
+    .ci {
+      width: 100%; overflow: hidden; position: relative;
+    }
+    .cc-hero  .ci { aspect-ratio: 16/10; }
+    .cc-side  .ci { aspect-ratio: 4/5; }
+    .cc-third .ci { aspect-ratio: 4/5; }
+    .cc-half  .ci { aspect-ratio: 4/3; }
+
+    /* Fabric texture backgrounds */
+    .ci-inner {
+      width: 100%; height: 100%;
+      transition: transform .7s cubic-bezier(.25,.46,.45,.94);
+      position: relative;
+    }
+    .cc:hover .ci-inner { transform: scale(1.05); }
+
+    /* BESPOKE — chalk stripe on charcoal */
+    .fab-bespoke {
+      background: linear-gradient(175deg, #241E18 0%, #181410 50%, #2A2318 100%);
+      background-image:
+        linear-gradient(175deg, #241E18 0%, #181410 50%, #2A2318 100%),
+        repeating-linear-gradient(-70deg,
+          transparent 0px, transparent 24px,
+          rgba(230,215,170,.09) 24px, rgba(230,215,170,.09) 25px,
+          transparent 25px, transparent 36px,
+          rgba(230,215,170,.04) 36px, rgba(230,215,170,.04) 37px);
+      background-blend-mode: normal, normal;
+    }
+
+    /* MTM — navy pinstripe */
+    .fab-mtm {
+      background: #0C1620;
+      background-image:
+        radial-gradient(ellipse at 30% 70%, rgba(30,60,90,.8) 0%, transparent 60%),
+        repeating-linear-gradient(0deg,
+          transparent 0px, transparent 14px,
+          rgba(150,180,220,.08) 14px, rgba(150,180,220,.08) 15px);
+    }
+
+    /* JACKET — grey houndstooth */
+    .fab-jacket {
+      background: #1A1A1A;
+      background-image:
+        repeating-conic-gradient(
+          rgba(255,255,255,.035) 0% 25%,
+          transparent 0% 50%
+        );
+      background-size: 10px 10px;
+    }
+
+    /* TROUSERS — charcoal herringbone */
+    .fab-trousers {
+      background: #161612;
+      background-image:
+        repeating-linear-gradient(45deg,
+          rgba(255,255,255,.03) 0px, rgba(255,255,255,.03) 1px,
+          transparent 1px, transparent 6px),
+        repeating-linear-gradient(-45deg,
+          rgba(255,255,255,.03) 0px, rgba(255,255,255,.03) 1px,
+          transparent 1px, transparent 6px);
+    }
+
+    /* COAT — brown tweed */
+    .fab-coat {
+      background: linear-gradient(155deg, #1E1610 0%, #140E08 50%, #241A12 100%);
+      background-image:
+        linear-gradient(155deg, #1E1610 0%, #140E08 50%, #241A12 100%),
+        repeating-linear-gradient(30deg,
+          rgba(180,120,60,.05) 0px, rgba(180,120,60,.05) 1px,
+          transparent 1px, transparent 5px),
+        repeating-linear-gradient(-30deg,
+          rgba(180,120,60,.03) 0px, rgba(180,120,60,.03) 1px,
+          transparent 1px, transparent 5px);
+      background-blend-mode: normal;
+    }
+
+    /* VEST — black barleycorn */
+    .fab-vest {
+      background: #101010;
+      background-image:
+        radial-gradient(rgba(255,255,255,.025) 1px, transparent 1px),
+        radial-gradient(rgba(255,255,255,.015) 1px, transparent 1px);
+      background-size: 8px 8px, 4px 4px;
+      background-position: 0 0, 4px 4px;
+    }
+
+    /* Gold sheen highlight */
+    .ci-inner::after {
+      content: '';
+      position: absolute; inset: 0;
+      background: radial-gradient(ellipse at 80% 20%,
+        rgba(196,162,74,.1) 0%, transparent 60%);
+      transition: opacity .4s;
+    }
+    .cc:hover .ci-inner::after { opacity: .6; }
+
+    /* Card label band (visible on hover) */
+    .ci-band {
+      position: absolute; bottom: 0; left: 0; right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, var(--gold), transparent);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform .4s cubic-bezier(.16,1,.3,1);
+    }
+    .cc:hover .ci-band { transform: scaleX(1); }
+
+    /* Card text */
+    .ct {
+      padding: 2rem 2.25rem 2.5rem;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Watermark number — editorial magazine style */
+    .c-num {
+      position: absolute;
+      top: -.5rem; right: 1.25rem;
+      font-family: var(--serif);
+      font-size: clamp(5rem, 10vw, 9rem);
+      font-weight: 300; line-height: 1;
+      color: transparent;
+      -webkit-text-stroke: 1px rgba(196,162,74,.10);
+      pointer-events: none; user-select: none;
+      z-index: 0; letter-spacing: -.04em;
+      transition: -webkit-text-stroke-color .3s;
+    }
+    .cc:hover .c-num { -webkit-text-stroke-color: rgba(196,162,74,.18); }
+
+    .c-tag {
+      display: inline-block;
+      font-size: .45rem; font-weight: 600; letter-spacing: .22em;
+      text-transform: uppercase; color: var(--gold);
+      border: 1px solid rgba(196,162,74,.3);
+      padding: .22rem .7rem; margin-bottom: .85rem;
+      position: relative; z-index: 1;
+    }
+    .c-name {
+      font-family: var(--serif);
+      font-size: clamp(1.6rem, 2.5vw, 2rem); font-weight: 400;
+      color: var(--white); line-height: 1.05;
+      margin-bottom: .55rem;
+      position: relative; z-index: 1;
+    }
+    .cc-hero .c-name { font-size: clamp(2rem, 3.5vw, 2.8rem); }
+    .c-desc {
+      font-size: .65rem; font-weight: 300;
+      line-height: 1.85; color: var(--muted);
+      position: relative; z-index: 1;
+    }
+    .c-link {
+      display: inline-flex; align-items: center; gap: .75rem;
+      font-size: .55rem; font-weight: 500; letter-spacing: .22em;
+      text-transform: uppercase; color: var(--gold);
+      text-decoration: none; margin-top: 1.5rem;
+      transition: gap .3s cubic-bezier(.16,1,.3,1), color .2s;
+      position: relative; z-index: 1;
+    }
+    .c-link::after { content: '→'; transition: transform .3s; }
+    .cc:hover .c-link { gap: 1.5rem; color: var(--gold-lt); }
+    .cc:hover .c-link::after { transform: translateX(3px); }
+
+    /* Gold top-line reveal on card hover */
+    .cc::before {
+      content: '' !important;
+      position: absolute !important;
+      top: 0 !important; left: 0 !important; right: 0 !important;
+      height: 1px !important;
+      background: linear-gradient(90deg, var(--gold), transparent) !important;
+      transform: scaleX(0) !important;
+      transform-origin: left !important;
+      transition: transform .5s cubic-bezier(.16,1,.3,1) !important;
+      z-index: 10 !important;
+      width: auto !important; /* override corner square size */
+      opacity: 1 !important;
+    }
+    .cc:hover::before { transform: scaleX(1) !important; }
+    /* corner squares — re-implement on ::after and cb/cd */
+    .cc::after,
+    .cc .cb, .cc .cd {
+      content: '';
+      position: absolute;
+      width: 7px; height: 7px;
+      background: var(--gold);
+      opacity: 0;
+      transition: opacity .2s;
+      z-index: 20; pointer-events: none;
+    }
+    .cc::after   { top: -1px;    right: -1px; }
+    .cc .cb      { bottom: -1px; left: -1px; }
+    .cc .cd      { bottom: -1px; right: -1px; }
+    .cc:hover::after,
+    .cc:hover .cb, .cc:hover .cd { opacity: 1; }
+
+    /* Gold accent card */
+    .cc-accent {
+      grid-column: span 4;
+      background: var(--gold);
+      padding: 3.5rem 3rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 240px;
+      position: relative;
+      overflow: hidden;
+    }
+    .cc-accent::before {
+      content: '"';
+      position: absolute;
+      top: -1rem; left: 1.5rem;
+      font-family: var(--serif);
+      font-size: 12rem; line-height: 1; font-weight: 300;
+      color: rgba(0,0,0,.07);
+      pointer-events: none; user-select: none;
+    }
+    .cc-accent-q {
+      font-family: var(--serif);
+      font-size: clamp(1.2rem, 2vw, 1.6rem); font-style: italic; font-weight: 300;
+      color: var(--black); line-height: 1.4; flex: 1;
+      position: relative; z-index: 1;
+    }
+    .cc-accent-by {
+      font-size: .48rem; font-weight: 600; letter-spacing: .3em;
+      text-transform: uppercase; color: rgba(0,0,0,.35);
+      margin-top: 2rem; position: relative; z-index: 1;
+    }
+
+    /* Wide CTA card */
+    .cc-cta {
+      grid-column: span 8;
+      padding: 4rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 3rem;
+      border-top: 1px solid var(--mid);
+      background: var(--card);
+      position: relative; overflow: hidden;
+    }
+    .cc-cta::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: linear-gradient(135deg, rgba(196,162,74,.04) 0%, transparent 60%);
+      pointer-events: none;
+    }
+    .cc-cta-text {
+      font-family: var(--serif);
+      font-size: clamp(1.4rem, 2.5vw, 2.2rem);
+      font-weight: 300; color: var(--white); line-height: 1.25;
+      position: relative; z-index: 1;
+    }
+
+    .c-img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      margin-bottom: 2rem;
+      filter: grayscale(100%) contrast(1.1);
+      transition: filter .5s, transform .5s;
+    }
+    .cc:hover .c-img {
+      filter: grayscale(0%) contrast(1);
+      transform: scale(1.05);
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 5rem;
+      align-items: center;
+    }
+    .about-img-wrap {
+      aspect-ratio: 4/5;
+      overflow: hidden;
+      border: 1px solid var(--mid);
+    }
+    .about-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* ── FABRICS ───────────────────────── */
+    .fabrics {
+      padding: 9rem 3rem;
+      border-bottom: 1px solid var(--mid);
+      display: grid;
+      grid-template-columns: 1.5fr 1fr;
+      gap: 6rem;
+      align-items: flex-start;
+    }
+
+    .fabrics-title {
+      font-family: var(--serif);
+      font-size: clamp(2.5rem, 4.5vw, 5.5rem);
+      font-weight: 300; line-height: .95;
+      letter-spacing: -.02em;
+      color: var(--white); margin-bottom: 2rem;
+    }
+    .fabrics-title em { font-style: italic; color: var(--gold); }
+
+    .fabrics-body {
+      font-size: .7rem; font-weight: 300;
+      line-height: 2.1; color: var(--muted); max-width: 32rem;
+    }
+
+    .swatch-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      grid-auto-rows: 200px;
+      gap: 2px;
+      background: transparent;
+      border: none;
+    }
+
+    .swatch {
+      position: relative; overflow: hidden;
+      cursor: pointer;
+      transition: all .6s cubic-bezier(.25,.46,.45,.94);
+      border: 1px solid rgba(255,255,255,.05);
+      background: var(--card);
+    }
+    .swatch:hover {
+      border-color: rgba(196,162,74,.3);
+      transform: translateY(-6px);
+      box-shadow: 0 20px 50px rgba(196,162,74,.15);
+    }
+
+    /* Masonry positioning */
+    .swatch-1 {
+      grid-column: 1;
+      grid-row: 1;
+    }
+    .swatch-2 {
+      grid-column: 2 / 4;
+      grid-row: 1 / 3;
+    }
+    .swatch-3 {
+      grid-column: 1;
+      grid-row: 2;
+    }
+    .swatch-4 {
+      grid-column: 1;
+      grid-row: 3;
+    }
+    .swatch-5 {
+      grid-column: 1 / 4;
+      grid-row: 4;
+      grid-auto-rows: 150px;
+    }
+
+    .swatch-bg {
+      width: 100%; height: 100%;
+      transition: transform .5s cubic-bezier(.25,.46,.45,.94);
+    }
+    .swatch:hover .swatch-bg { transform: scale(1.08); }
+
+    .sw-1 {
+      background: #1A1510;
+      background-image:
+        repeating-linear-gradient(-65deg,
+          transparent 0, transparent 26px,
+          rgba(220,200,140,.1) 26px, rgba(220,200,140,.1) 27px);
+    }
+    .sw-2 {
+      background: #0C1420;
+      background-image:
+        repeating-linear-gradient(0deg,
+          transparent 0, transparent 13px,
+          rgba(140,180,220,.1) 13px, rgba(140,180,220,.1) 14px);
+    }
+    .sw-3 {
+      background: #1C1612;
+      background-image:
+        repeating-linear-gradient(45deg,
+          rgba(255,255,255,.04) 0, rgba(255,255,255,.04) 1px,
+          transparent 1px, transparent 7px),
+        repeating-linear-gradient(-45deg,
+          rgba(255,255,255,.04) 0, rgba(255,255,255,.04) 1px,
+          transparent 1px, transparent 7px);
+    }
+    .sw-4 {
+      background: #101010;
+      background-image: radial-gradient(rgba(255,255,255,.035) 1px, transparent 1px);
+      background-size: 6px 6px;
+    }
+    .sw-5 {
+      background: linear-gradient(135deg, #1A1510 0%, #0C1420 50%, #1C1612 100%);
+      background-image:
+        repeating-linear-gradient(45deg,
+          rgba(196,162,74,.08) 0, rgba(196,162,74,.08) 1px,
+          transparent 1px, transparent 4px);
+    }
+
+    .swatch-overlay {
+      position: absolute; bottom: 0; left: 0; right: 0;
+      padding: 1.5rem;
+      background: linear-gradient(to top, rgba(0,0,0,.95) 0%, rgba(0,0,0,.5) 100%);
+      display: flex;
+      flex-direction: column;
+      gap: .3rem;
+      opacity: 0;
+      transition: opacity .5s cubic-bezier(.25,.46,.45,.94);
+      transform: translateY(10px);
+    }
+    .swatch:hover .swatch-overlay {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .swatch-label-name {
+      font-size: .55rem; font-weight: 500; letter-spacing: .15em;
+      text-transform: uppercase; color: var(--white);
+      display: block;
+      transition: color .4s cubic-bezier(.25,.46,.45,.94);
+    }
+    .swatch:hover .swatch-label-name {
+      color: var(--gold);
+    }
+    .swatch-country {
+      font-size: .5rem; font-weight: 400; letter-spacing: .1em;
+      color: rgba(196,162,74,.8);
+      transition: color .4s cubic-bezier(.25,.46,.45,.94);
+    }
+    .swatch:hover .swatch-country {
+      color: var(--gold);
+    }
+    .swatch-premium {
+      font-size: .6rem; font-weight: 600; letter-spacing: .2em;
+      color: var(--gold);
+      text-transform: uppercase;
+      text-shadow: 0 0 20px rgba(196,162,74,.4);
+    }
+
+    /* ── TAILOR STORY (GSAP Pinned) ────── */
+    .tailor-story {
+      height: 100vh;
+      width: 100%;
+      background: var(--black);
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-bottom: 1px solid var(--mid);
+    }
+    .ts-step {
+      position: absolute;
+      top: 50%; left: 50%;
+      transform: translate(-50%, -40%);
+      width: 100%;
+      max-width: 40rem;
+      text-align: center;
+      opacity: 0;
+      pointer-events: none;
+      z-index: 10;
+      padding: 0 2rem;
+    }
+    .ts-title {
+      font-family: var(--serif);
+      font-size: clamp(3rem, 6vw, 6rem);
+      font-weight: 300;
+      color: var(--white);
+      margin-bottom: 1rem;
+      line-height: .9;
+      text-transform: uppercase;
+    }
+    .ts-desc {
+      font-size: .65rem;
+      font-weight: 300;
+      color: var(--muted);
+      line-height: 1.8;
+      max-width: 20rem;
+      margin: 0 auto;
+    }
+    
+    .ts-visual {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 1;
+    }
+    
+    .ts-chalk-svg {
+      width: 100%; height: 100%;
+      opacity: 0.2;
+    }
+    .ts-chalk-solid {
+      stroke: var(--gold);
+      stroke-width: 1px;
+      fill: none;
+      stroke-dasharray: 2000;
+      stroke-dashoffset: 2000;
+    }
+
+    .ts-fabric {
+      width: 250px; height: 350px;
+      display: flex;
+      opacity: 0.15;
+    }
+    .ts-fab-half {
+      width: 50%; height: 100%;
+      background: repeating-linear-gradient(45deg, #fff, #fff 1px, transparent 1px, transparent 6px);
+    }
+    .ts-fab-left { border-right: 1px dashed var(--gold); }
+
+    /* ── PROCESS ───────────────────────── */
+    .process {
+      padding: 9rem 0;
+      border-bottom: 1px solid var(--mid);
+      overflow: hidden;
+    }
+
+    .process-head {
+      padding: 0 3rem;
+      margin-bottom: 5rem;
+      max-width: 60rem;
+    }
+
+    .process-h2 {
+      font-family: var(--serif);
+      font-size: clamp(2.8rem, 5vw, 5.6rem);
+      font-weight: 300;
+      line-height: .88;
+      letter-spacing: -.02em;
+      color: var(--white);
+    }
+    .process-h2 em { font-style: italic; color: var(--gold); }
+
+    .process-sub {
+      font-size: .72rem;
+      font-weight: 300;
+      line-height: 1.95;
+      color: var(--soft);
+      max-width: 24rem;
+      margin-top: 1.5rem;
+      position: relative;
+      z-index: 1;
+    }
+
+    .process-note-label {
+      display: block;
+      font-size: .5rem;
+      font-weight: 600;
+      letter-spacing: .24em;
+      text-transform: uppercase;
+      color: var(--gold-dk);
+      margin-bottom: 1rem;
+    }
+    .process-meta {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1px;
+      background: var(--mid);
+      border: 1px solid var(--mid);
+      position: relative;
+      z-index: 1;
+    }
+    .process-meta-item {
+      background: rgba(255,255,255,.02);
+      padding: 1rem 1.1rem;
+    }
+    .process-meta-label {
+      display: block;
+      font-size: .45rem;
+      font-weight: 600;
+      letter-spacing: .24em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: .45rem;
+    }
+    .process-meta-value {
+      font-family: var(--serif);
+      font-size: 1.1rem;
+      color: var(--white);
+    }
+
+    .steps {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+      padding: 2rem 3rem;
+      background: var(--black);
+      border: none;
+    }
+
+    .step {
+      position: relative;
+      display: flex;
+      align-items: center;
+      background: var(--card);
+      border: 1px solid var(--mid);
+      transition: all .6s cubic-bezier(.25,.46,.45,.94);
+      overflow: hidden;
+    }
+    .step:hover {
+      border-color: var(--gold);
+      transform: translateY(-8px);
+      box-shadow: 0 16px 40px rgba(255,255,255,.08);
+    }
+
+    /* Step 1: ОГРОМНЫЙ (full width, 400px height) */
+    .step-1 {
+      width: 100%;
+      height: 400px;
+      justify-content: flex-start;
+      align-items: flex-end;
+      padding: 3rem;
+      background: linear-gradient(135deg, rgba(255,255,255,.04) 0%, transparent 60%);
+    }
+    .step-content-1 {
+      width: 45%;
+      z-index: 2;
+    }
+
+    /* Step 2: Средний (60% width, right, 200px height) */
+    .step-2 {
+      width: 60%;
+      height: 200px;
+      margin-left: auto;
+      justify-content: flex-end;
+      align-items: center;
+      padding: 2rem;
+      background: linear-gradient(135deg, rgba(196,162,74,.08) 0%, transparent 100%);
+    }
+    .step-content-2 {
+      width: 100%;
+      text-align: right;
+      z-index: 2;
+    }
+
+    /* Step 3: Маленький (40% width, left, 150px height) */
+    .step-3 {
+      width: 40%;
+      height: 150px;
+      margin-left: 0;
+      justify-content: center;
+      align-items: center;
+      padding: 2rem;
+      text-align: center;
+      background: linear-gradient(135deg, rgba(255,255,255,.02) 0%, transparent 100%);
+    }
+    .step-content-3 {
+      width: 100%;
+      z-index: 2;
+    }
+
+    /* Step 4: Средний-большой (70% width, right, 250px height) */
+    .step-4 {
+      width: 70%;
+      height: 250px;
+      margin-left: auto;
+      justify-content: flex-end;
+      align-items: center;
+      padding: 2.5rem;
+      background: linear-gradient(135deg, rgba(196,162,74,.06) 0%, transparent 100%);
+    }
+    .step-content-4 {
+      width: 100%;
+      text-align: right;
+      z-index: 2;
+    }
+
+    .step-content {
+      position: relative;
+      z-index: 2;
+    }
+
+    .step-num {
+      position: absolute;
+      width: 3.5rem;
+      height: 3.5rem;
+      background: var(--black);
+      border: 1px solid var(--mid);
+      color: var(--muted);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: .8rem;
+      font-weight: 600;
+      z-index: 3;
+      transition: all .5s cubic-bezier(.25,.46,.45,.94);
+    }
+
+    /* Different positions for each step number */
+    .step-num-1 { top: 2rem; left: 2rem; }
+    .step-num-2 { top: 1.5rem; right: 1.5rem; }
+    .step-num-3 { bottom: 1.5rem; left: 1.5rem; }
+    .step-num-4 { top: 1.5rem; right: 2rem; }
+
+    .step:hover .step-num {
+      border-color: var(--gold);
+      color: var(--gold);
+      box-shadow: 0 0 20px rgba(196,162,74,.4);
+      transform: scale(1.1);
+    }
+
+    .step-name {
+      font-family: var(--serif);
+      font-size: 1.4rem;
+      font-weight: 300;
+      color: var(--white);
+      margin-bottom: .6rem;
+      line-height: 1.1;
+      transition: color .5s cubic-bezier(.25,.46,.45,.94);
+    }
+    .step:hover .step-name {
+      color: var(--gold);
+    }
+    .step-desc {
+      font-size: .68rem;
+      font-weight: 300;
+      line-height: 1.8;
+      color: var(--muted);
+      transition: color .5s cubic-bezier(.25,.46,.45,.94);
+    }
+    .step:hover .step-desc {
+      color: var(--soft);
+    }
+
+    .step-big-number {
+      font-family: var(--serif);
+      font-size: clamp(3rem, 8vw, 4.5rem);
+      font-weight: 300;
+      color: var(--gold);
+      line-height: 1;
+      margin-bottom: .5rem;
+      transition: all .5s cubic-bezier(.25,.46,.45,.94);
+    }
+    .step:hover .step-big-number {
+      color: var(--white);
+      transform: scale(1.08);
+    }
+
+    /* ── EVALUATIONS & GALLERY ─────────── */
+    .evaluations {
+      padding: 9rem 0 5rem;
+      border-bottom: 1px solid var(--mid);
+    }
+    .eval-head, .gallery-head { padding: 0 3rem; margin-bottom: 5rem; }
+    .eval-cards {
+      display: flex; gap: 2rem; padding: 0 3rem 2rem;
+      overflow-x: auto; scroll-snap-type: x mandatory;
+      scrollbar-width: none;
+    }
+    .eval-cards::-webkit-scrollbar { display: none; }
+    .ec {
+      scroll-snap-align: center; min-width: 340px; width: 38vw;
+      background: var(--card); padding: 3.5rem 3rem 3rem;
+      border: 1px solid var(--mid);
+      flex-shrink: 0; display: flex; flex-direction: column; justify-content: space-between;
+      position: relative; overflow: hidden;
+      transition: border-color .3s, background .3s;
+    }
+    .ec:hover { border-color: rgba(196,162,74,.3); background: #1A1714; }
+    /* Huge decorative quote mark */
+    .ec::before {
+      content: '\201C';
+      position: absolute;
+      top: -1.5rem; left: 1.5rem;
+      font-family: var(--serif);
+      font-size: 10rem; line-height: 1; font-weight: 300;
+      color: var(--gold); opacity: .08;
+      pointer-events: none; user-select: none;
+      transition: opacity .3s;
+    }
+    .ec:hover::before { opacity: .14; }
+    /* Gold top accent line */
+    .ec::after {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0; height: 1px;
+      background: linear-gradient(90deg, var(--gold), transparent);
+      transform: scaleX(0); transform-origin: left;
+      transition: transform .5s cubic-bezier(.16,1,.3,1);
+    }
+    .ec:hover::after { transform: scaleX(1); }
+    .ec-q {
+      font-family: var(--serif);
+      font-size: clamp(1.1rem, 2vw, 1.35rem);
+      font-style: italic; color: var(--cream); line-height: 1.65;
+      margin-bottom: 2.5rem;
+      position: relative; z-index: 1;
+    }
+    .ec-name {
+      font-size: .53rem; font-weight: 500; letter-spacing: .25em;
+      text-transform: uppercase; color: var(--gold);
+      position: relative; z-index: 1;
+      display: flex; align-items: center; gap: .75rem;
+    }
+    .ec-name::before {
+      content: '';
+      display: block; width: 1.5rem; height: 1px;
+      background: var(--gold-dk);
+    }
+
+    .gallery {
+      padding: 9rem 0;
+      border-bottom: 1px solid var(--mid);
+    }
+    .gal-scroll {
+      display: flex; gap: 1px;
+      overflow-x: auto; scroll-snap-type: x mandatory;
+      background: var(--mid); border-top: 1px solid var(--mid); border-bottom: 1px solid var(--mid);
+      scrollbar-width: none;
+    }
+    .gal-scroll::-webkit-scrollbar { display: none; }
+    .gal-item {
+      scroll-snap-align: center; flex-shrink: 0;
+      width: 32vw; min-width: 280px; aspect-ratio: 3/4;
+      background: #111; position: relative; overflow: hidden;
+    }
+    .gal-item::after {
+      content: 'Фото в обработке...';
+      position: absolute; inset: 0;
+      display: flex; align-items: center; justify-content: center; text-align: center;
+      font-size: .65rem; font-family: var(--serif); color: var(--muted); font-style: italic;
+      background: repeating-linear-gradient(45deg, #151515, #151515 2px, #111 2px, #111 4px);
+    }
+
+    /* ── CONTACT ───────────────────────── */
+    .contact {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      position: relative;
+      z-index: 5;
+      background: var(--black);
+    }
+
+    .contact-left {
+      background: var(--dark);
+      padding: 7rem 3rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border-right: 1px solid var(--mid);
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* Diagonal stripe bg on contact */
+    .contact-left::before {
+      content: '';
+      position: absolute; inset: 0;
+      background-image:
+        repeating-linear-gradient(-70deg,
+          transparent 0, transparent 50px,
+          rgba(196,162,74,.025) 50px, rgba(196,162,74,.025) 51px);
+      pointer-events: none;
+    }
+
+    .contact-h2 {
+      font-family: var(--serif);
+      font-size: clamp(4rem, 8vw, 11rem);
+      font-weight: 300; line-height: .86;
+      letter-spacing: -.03em; color: var(--white);
+      position: relative; z-index: 1;
+    }
+    .contact-h2 em { font-style: italic; color: var(--gold); display: block; }
+
+    .contact-addr {
+      position: relative; z-index: 1;
+    }
+    .contact-addr p {
+      font-size: .65rem; font-weight: 300;
+      line-height: 1.9; color: var(--muted);
+    }
+
+    .contact-right {
+      padding: 7rem 3rem;
+      display: flex; flex-direction: column;
+      justify-content: space-between;
+      gap: 3rem;
+    }
+
+    .c-block-label {
+      font-size: .52rem; font-weight: 500; letter-spacing: .3em;
+      text-transform: uppercase; color: var(--gold-dk);
+      margin-bottom: .6rem;
+    }
+    .c-block-val {
+      font-family: var(--serif);
+      font-size: 1.2rem; font-weight: 400; color: var(--white);
+    }
+    .c-block-val a {
+      color: inherit; text-decoration: none; transition: color .2s;
+    }
+    .c-block-val a:hover { color: var(--gold); }
+    .c-block-hint {
+      font-size: .58rem; font-weight: 300;
+      color: var(--muted); margin-top: .25rem;
+    }
+
+    .btn-wa {
+      display: inline-flex; align-items: center; gap: .8rem;
+      border: 1px solid var(--gold-dk);
+      padding: 1rem 1.75rem;
+      font-size: .58rem; font-weight: 600; letter-spacing: .2em;
+      text-transform: uppercase; color: var(--gold);
+      text-decoration: none;
+      transition: all .25s; cursor: pointer; width: fit-content;
+      position: relative; overflow: hidden;
+    }
+    .btn-wa::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: var(--gold);
+      transform: translateY(101%);
+      transition: transform .35s cubic-bezier(.16,1,.3,1);
+    }
+    .btn-wa:hover { color: var(--black); }
+    .btn-wa:hover::before { transform: none; }
+    .btn-wa svg, .btn-wa span { position: relative; z-index: 1; }
+    .btn-wa svg { width: 14px; height: 14px; }
+
+    .link-ig {
+      display: flex; align-items: center; gap: .6rem;
+      font-size: .58rem; font-weight: 400; letter-spacing: .12em;
+      color: var(--muted); text-decoration: none;
+      transition: color .2s;
+    }
+    .link-ig:hover { color: var(--cream); }
+    .link-ig svg { width: 13px; height: 13px; }
+
+    /* ── SECTION DIVIDERS ──────────────── */
+    .sec-divider {
+      width: 100%;
+      height: 1px;
+      background: linear-gradient(90deg, transparent 0%, var(--gold-dk) 30%, var(--gold) 50%, var(--gold-dk) 70%, transparent 100%);
+      opacity: .35;
+      position: relative;
+      z-index: 2;
+    }
+
+    /* ── SECTION NUMBER LABEL ───────────── */
+    .sec-num {
+      font-family: var(--serif);
+      font-size: .55rem; font-weight: 300;
+      letter-spacing: .35em; color: var(--gold-dk);
+      text-transform: uppercase;
+      display: flex; align-items: center; gap: 1rem;
+      margin-bottom: 2rem;
+    }
+    .sec-num::after {
+      content: ''; display: block;
+      width: 2.5rem; height: 1px;
+      background: var(--gold-dk);
+    }
+
+    /* ── PROCESS STEPS ENHANCEMENT ─────── */
+    .process-step-num {
+      font-family: var(--serif);
+      font-size: clamp(4rem, 8vw, 7rem);
+      font-weight: 300; line-height: 1;
+      color: transparent;
+      -webkit-text-stroke: 1px rgba(196,162,74,.15);
+      display: block; margin-bottom: .5rem;
+      letter-spacing: -.04em;
+    }
+
+    /* ── ENHANCED TEXT ANIMATIONS ──────── */
+    .hero-title,
+    .about-title,
+    .process-h2,
+    .contact-h2,
+    .fabrics-title {
+      position: relative;
+      background: linear-gradient(135deg, var(--white) 0%, var(--linen) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      transition: -webkit-text-fill-color .4s cubic-bezier(.16,1,.3,1);
+    }
+
+    /* Highlight underline effect on headings */
+    .about-title em,
+    .process-h2 em,
+    .contact-h2 em,
+    .fabrics-title em {
+      position: relative;
+    }
+    .about-title em::after,
+    .process-h2 em::after,
+    .contact-h2 em::after,
+    .fabrics-title em::after {
+      content: '';
+      position: absolute;
+      bottom: -4px; left: 0; right: 0;
+      height: 2px;
+      background: var(--gold);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform .8s cubic-bezier(.16,1,.3,1);
+    }
+
+    .about:hover .about-title em::after,
+    .process:hover .process-h2 em::after,
+    .contact:hover .contact-h2 em::after,
+    .fabrics:hover .fabrics-title em::after {
+      transform: scaleX(1);
+    }
+
+    /* ── SECTION HOVER EFFECTS ────────── */
+    section {
+      transition: background .4s ease;
+    }
+
+    /* Enhanced eyebrow animations */
+    .eyebrow {
+      position: relative;
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      animation: eyebrowFadeIn .8s ease forwards;
+      opacity: 0;
+    }
+    @keyframes eyebrowFadeIn {
+      from { opacity: 0; transform: translateX(-10px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+
+    .eyebrow::before {
+      animation: lineGrow .8s cubic-bezier(.16,1,.3,1) .2s forwards;
+      transform: scaleX(0);
+      transform-origin: left;
+    }
+    @keyframes lineGrow {
+      to { transform: scaleX(1); }
+    }
+
+    /* Enhanced button glow on hover */
+    .btn-gold::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      background: radial-gradient(circle at 30% 30%, rgba(255,255,255,.2) 0%, transparent 70%);
+      opacity: 0;
+      transition: opacity .3s;
+    }
+    .btn-gold:hover::after { opacity: 1; }
+
+    /* ── FOOTER ────────────────────────── */
+    footer {
+      background: var(--dark);
+      padding: 8rem 3rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 3rem;
+      position: relative;
+      z-index: 1; /* Under contact */
+    }
+    .footer-logo {
+      font-family: var(--serif);
+      font-size: 3rem; font-weight: 300; letter-spacing: .5em;
+      text-transform: uppercase; color: var(--gold);
+    }
+    .footer-copy {
+      font-size: .55rem; font-weight: 300;
+      letter-spacing: .15em; color: var(--muted);
+      text-transform: uppercase;
+    }
+
+    /* ── ENHANCED CATALOG CARD EFFECTS ──── */
+    .cc {
+      position: relative;
+      transition: all .4s cubic-bezier(.16,1,.3,1);
+      transform: translateY(0);
+    }
+    .cc:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 25px 50px rgba(196,162,74,.15);
+    }
+
+    /* Glassmorphism overlay on hover */
+    .cc::after {
+      transition: background .4s cubic-bezier(.16,1,.3,1);
+    }
+    .cc:hover::after {
+      background: linear-gradient(135deg,
+        rgba(196,162,74,.08) 0%,
+        rgba(196,162,74,.03) 50%,
+        transparent 100%);
+    }
+
+    /* Image zoom with blur effect */
+    .c-img {
+      transition: filter .6s cubic-bezier(.16,1,.3,1), transform .6s cubic-bezier(.16,1,.3,1);
+    }
+    .cc:hover .c-img {
+      transform: scale(1.08) rotate(1deg);
+      filter: grayscale(0%) contrast(1.1) brightness(1.05);
+    }
+
+    /* Stagger animation for catalog grid */
+    .cc:nth-child(1) { animation-delay: 0s; }
+    .cc:nth-child(2) { animation-delay: 0.1s; }
+    .cc:nth-child(3) { animation-delay: 0.2s; }
+    .cc:nth-child(4) { animation-delay: 0.3s; }
+    .cc:nth-child(5) { animation-delay: 0.4s; }
+    .cc:nth-child(6) { animation-delay: 0.5s; }
+
+    /* ── ENHANCED BUTTON EFFECTS ────────── */
+    .btn-gold {
+      transition: all .3s cubic-bezier(.16,1,.3,1);
+      box-shadow: 0 4px 15px rgba(196,162,74,0);
+    }
+    .btn-gold:hover {
+      box-shadow: 0 12px 35px rgba(196,162,74,.25);
+      transform: translateY(-3px);
+    }
+    .btn-gold::before {
+      transition: transform .5s cubic-bezier(.16,1,.3,1);
+    }
+
+    /* ── ENHANCED LINK EFFECTS ────────── */
+    .c-link {
+      transition: all .3s cubic-bezier(.16,1,.3,1);
+      position: relative;
+    }
+    .c-link::before {
+      content: '';
+      position: absolute;
+      bottom: -2px; left: 0; right: 0;
+      height: 1px;
+      background: var(--gold);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform .4s cubic-bezier(.16,1,.3,1);
+    }
+    .cc:hover .c-link::before {
+      transform: scaleX(1);
+    }
+
+    /* ── ENHANCED SWATCH EFFECTS ──────── */
+    .swatch {
+      transition: all .3s cubic-bezier(.16,1,.3,1);
+      box-shadow: inset 0 0 0 0px rgba(196,162,74,0);
+    }
+    .swatch:hover {
+      box-shadow: inset 0 0 0 2px rgba(196,162,74,.4);
+      transform: scale(1.02);
+    }
+
+    .swatch-label {
+      transition: all .4s cubic-bezier(.16,1,.3,1);
+      backdrop-filter: blur(8px);
+    }
+
+    /* ── ENHANCED STEP EFFECTS ────────── */
+    .step:hover .step-content {
+      box-shadow: 0 15px 40px rgba(196,162,74,.12);
+      border-color: var(--gold);
+      transform: translateY(-8px);
+    }
+
+    .step-num {
+      transition: all .4s cubic-bezier(.16,1,.3,1);
+      box-shadow: 0 0 0 0px rgba(196,162,74,0);
+    }
+    .step:hover .step-num {
+      box-shadow: 0 0 25px rgba(196,162,74,.4);
+      transform: translate(-50%, -50%) scale(1.1);
+    }
+
+    /* ── ENHANCED EVALUATION CARD EFFECTS */
+    .ec {
+      transition: all .4s cubic-bezier(.16,1,.3,1);
+      transform: translateY(0);
+    }
+    .ec:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 45px rgba(196,162,74,.12);
+      background: linear-gradient(135deg, rgba(24,21,18,.8) 0%, rgba(20,18,16,.9) 100%);
+    }
+
+    /* ── ENHANCED 3D & LIGHT EFFECTS (PRIORITY 1) ──── */
+
+    /* Catalog Cards 3D Perspective & Light Sweep */
+    .cc {
+      perspective: 1200px;
+      transform-style: preserve-3d;
+      will-change: transform, box-shadow;
+    }
+
+    .cc:hover {
+      /* Усилить существующие эффекты + 3D rotation */
+      transform: translateY(-12px) rotateX(1.5deg) rotateY(-2deg) rotateZ(0.5deg);
+      box-shadow:
+        0 30px 60px rgba(196,162,74,.2),
+        0 20px 40px rgba(196,162,74,.12),
+        inset 0 1px 2px rgba(255,255,255,.08);
+    }
+
+    /* Light sweep animation on catalog cards */
+    .cc > *:first-child::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: linear-gradient(90deg,
+        transparent 0%,
+        rgba(255,255,255,.12) 45%,
+        rgba(255,255,255,.05) 55%,
+        transparent 100%);
+      opacity: 0;
+      transform: translateX(-100%);
+      pointer-events: none;
+      z-index: 8;
+      border-radius: inherit;
+      display: none;
+    }
+
+    .cc:hover > *:first-child::before {
+      display: block;
+      animation: lightSweep 1.3s cubic-bezier(.25,.46,.45,.94) forwards;
+    }
+
+    @keyframes lightSweep {
+      0% {
+        transform: translateX(-100%);
+        opacity: 0;
+      }
+      30% {
+        opacity: 1;
+      }
+      70% {
+        opacity: 1;
+      }
+      100% {
+        transform: translateX(100%);
+        opacity: 0;
+      }
+    }
+
+    /* Enhanced image hover with brightness & drop-shadow */
+    .c-img {
+      will-change: transform, filter;
+      transition: transform .6s cubic-bezier(.16,1,.3,1), filter .6s cubic-bezier(.16,1,.3,1);
+    }
+    .cc:hover .c-img {
+      transform: scale(1.1) rotate(1.5deg);
+      filter: grayscale(0%) contrast(1.15) brightness(1.08) drop-shadow(0 8px 16px rgba(196,162,74,.25));
+    }
+
+    /* ── ENHANCED GLOW ANIMATIONS (PRIORITY 3) ──── */
+
+    /* Process Step pulsing glow animation */
+    @keyframes pulseGlow {
+      0%, 100% {
+        box-shadow: 0 0 20px rgba(196,162,74,.3);
+      }
+      50% {
+        box-shadow: 0 0 40px rgba(196,162,74,.6), 0 0 60px rgba(196,162,74,.3);
+      }
+    }
+
+    .step.active .step-num {
+      animation: pulseGlow 2.5s ease-in-out infinite;
+    }
+
+    /* Process step content glow on hover */
+    .step-content {
+      will-change: box-shadow, transform;
+    }
+
+    /* ── MOBILE MENU ────────────────────── */
+    .menu-toggle {
+      display: none;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      width: 40px; height: 40px;
+      background: none; border: none; cursor: pointer;
+      z-index: 101;
+    }
+    .menu-toggle span {
+      display: block; width: 22px; height: 1px;
+      background: var(--cream); margin: 3px 0;
+      transition: 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .menu-toggle.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .menu-toggle.open span:nth-child(2) { opacity: 0; }
+    .menu-toggle.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+    .mobile-nav-overlay {
+      position: fixed; inset: 0;
+      background: rgba(8, 7, 5, 0.98);
+      backdrop-filter: blur(8px);
+      z-index: 99;
+      display: flex; flex-direction: column;
+      align-items: center; justify-content: center; gap: 2rem;
+      opacity: 0; pointer-events: none;
+      transition: opacity 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .mobile-nav-overlay.open { opacity: 1; pointer-events: all; }
+    .mobile-nav-overlay a {
+      font-family: var(--serif); font-size: 2.5rem; font-weight: 300;
+      color: var(--cream); text-decoration: none;
+      opacity: 0; transform: translateY(20px);
+      transition: opacity 0.4s, transform 0.4s;
+    }
+    .mobile-nav-overlay.open a {
+      opacity: 1; transform: none;
+    }
+    .mobile-nav-overlay a:nth-child(1) { transition-delay: 0.1s; }
+    .mobile-nav-overlay a:nth-child(2) { transition-delay: 0.15s; }
+    .mobile-nav-overlay a:nth-child(3) { transition-delay: 0.2s; }
+    .mobile-nav-overlay a:nth-child(4) { transition-delay: 0.25s; }
+
+    /* ── RESPONSIVE ────────────────────── */
+    /* ── 2GIS BADGE (hero) ───────────────── */
+    .hero-2gis {
+      display: inline-flex; align-items: center; gap: .5rem;
+      margin-top: 1.5rem;
+      font-size: .58rem; font-weight: 400; letter-spacing: .08em;
+      color: var(--muted); text-decoration: none;
+      transition: color .2s;
+      position: relative; z-index: 2;
+      opacity: 0;
+      animation: fadeUp .8s 1.15s cubic-bezier(.16,1,.3,1) forwards;
+    }
+    .hero-2gis:hover { color: var(--cream); }
+    .hero-2gis-stars { color: var(--gold); letter-spacing: .05em; font-size: .65rem; }
+    .hero-2gis-text { color: inherit; }
+
+    /* ── SERVICE CARD DURATION ───────────── */
+    .c-duration {
+      font-size: .55rem; font-weight: 400; letter-spacing: .1em;
+      color: var(--stone); margin-bottom: 1.25rem; margin-top: -.5rem;
+    }
+
+    /* ── 2GIS BADGE (reviews) ────────────── */
+    .eval-2gis {
+      display: inline-flex; align-items: center; gap: .6rem;
+      margin-bottom: 2.5rem;
+      font-size: .62rem; letter-spacing: .08em;
+      text-decoration: none; color: var(--muted);
+      border: 1px solid var(--mid);
+      padding: .6rem 1.2rem;
+      transition: border-color .2s, color .2s;
+    }
+    .eval-2gis:hover { border-color: var(--gold); color: var(--cream); }
+    .eval-2gis-stars { color: var(--gold); font-size: .75rem; }
+    .eval-2gis-score { color: var(--cream); font-weight: 500; }
+    .eval-2gis-sep { color: var(--stone); }
+    .eval-2gis-count { color: var(--soft); }
+    .eval-2gis-src { color: var(--gold); }
+
+    /* ── FAQ ─────────────────────────────── */
+    .faq {
+      padding: 7rem 3rem;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    .faq-head { margin-bottom: 4rem; }
+    .faq-list { display: flex; flex-direction: column; }
+
+    .faq-item {
+      border-top: 1px solid var(--mid);
+    }
+    .faq-item:last-child { border-bottom: 1px solid var(--mid); }
+
+    .faq-q {
+      list-style: none;
+      padding: 1.5rem 0;
+      font-family: var(--serif);
+      font-size: clamp(1.1rem, 2vw, 1.4rem);
+      font-weight: 400;
+      color: var(--cream);
+      cursor: pointer;
+      display: flex; justify-content: space-between; align-items: center;
+      gap: 1rem;
+      transition: color .2s;
+    }
+    .faq-q::-webkit-details-marker { display: none; }
+    .faq-q::after {
+      content: '+';
+      font-family: var(--sans);
+      font-size: 1.2rem; font-weight: 300;
+      color: var(--gold); flex-shrink: 0;
+      transition: transform .3s;
+    }
+    .faq-item[open] .faq-q { color: var(--white); }
+    .faq-item[open] .faq-q::after { transform: rotate(45deg); }
+    .faq-q:hover { color: var(--white); }
+
+    .faq-a {
+      padding: 0 0 1.75rem;
+      font-size: .75rem; font-weight: 300;
+      line-height: 1.8; letter-spacing: .04em;
+      color: var(--muted);
+      max-width: 680px;
+    }
+
+    /* ── CONTACT HOURS ───────────────────── */
+    .contact-hours {
+      margin-top: .75rem;
+      font-size: .6rem; font-weight: 400; letter-spacing: .15em;
+      text-transform: uppercase; color: var(--gold); opacity: .8;
+    }
+
+    /* ── TELEGRAM BUTTON ─────────────────── */
+    .btn-tg {
+      display: inline-flex; align-items: center; gap: .75rem;
+      padding: .85rem 1.75rem;
+      border: 1px solid var(--mid);
+      font-size: .58rem; font-weight: 500; letter-spacing: .2em;
+      text-transform: uppercase; color: var(--soft);
+      text-decoration: none; transition: border-color .2s, color .2s;
+    }
+    .btn-tg svg { width: 16px; height: 16px; flex-shrink: 0; }
+    .btn-tg:hover { border-color: var(--gold); color: var(--cream); }
+
+    /* ── FLOATING WHATSAPP ───────────────── */
+    .float-wa {
+      position: fixed; bottom: 2rem; right: 2rem;
+      z-index: 200;
+      display: flex; align-items: center; gap: .6rem;
+      background: #25D366; color: #fff;
+      padding: .85rem 1.4rem;
+      font-size: .6rem; font-weight: 600; letter-spacing: .15em;
+      text-transform: uppercase; text-decoration: none;
+      box-shadow: 0 4px 24px rgba(37,211,102,.35);
+      opacity: 0; transform: translateY(12px);
+      transition: opacity .4s, transform .4s, background .2s;
+      pointer-events: none;
+    }
+    .float-wa.visible {
+      opacity: 1; transform: none; pointer-events: auto;
+    }
+    .float-wa:hover { background: #1ebe5d; }
+    .float-wa svg { width: 18px; height: 18px; flex-shrink: 0; }
+    @media (max-width: 768px) {
+      .float-wa-text { display: none; }
+      .float-wa { padding: .9rem; border-radius: 50%; }
+    }
+
+    @media (max-width: 1024px) {
+      .about { gap: 4rem; }
+      .fabrics { gap: 4rem; }
+    }
+
+    @media (max-width: 768px) {
+      nav { padding: 1.25rem 1.5rem; }
+      .nav-links { display: none; }
+      .nav-wa { margin-right: 0; }
+      .nav-wa .wa-text { display: none; }
+      .nav-wa svg { margin-right: 1.5rem; width: 18px; height: 18px; }
+      .menu-toggle { display: flex; }
+
+      .hero-left { padding: 7rem 1.5rem 4rem; }
+      .hero-badge { bottom: 4rem; right: 1.5rem; width: 80px; height: 80px; }
+      .hero-scroll { display: none; }
+
+      .about { grid-template-columns: 1fr; padding: 5rem 1.5rem; gap: 3rem; }
+      .about-stats { grid-template-columns: repeat(2, 1fr); }
+
+      .catalog-header { padding: 4rem 1.5rem 3rem; flex-direction: column; align-items: flex-start; gap: .75rem; }
+
+      .cat-grid { grid-template-columns: repeat(2, 1fr); }
+      .cc-hero   { grid-column: span 2; }
+      .cc-side   { grid-column: span 2; }
+      .cc-third  { grid-column: span 1; }
+      .cc-half   { grid-column: span 2; }
+      .cc-quote  { grid-column: span 2; }
+      .cc-accent { grid-column: span 2; }
+      .cc-wide   { grid-column: span 2; }
+      .cc-cta    { grid-column: span 2; flex-direction: column; align-items: flex-start; }
+
+      .fabrics { grid-template-columns: 1fr; padding: 5rem 1.5rem; gap: 3rem; }
+
+      .process { padding: 5rem 1.5rem; }
+      .process-head {
+        grid-template-columns: 1fr;
+        padding: 0;
+        gap: 1.25rem;
+      }
+      .process-intro,
+      .process-note { padding: 1.5rem; }
+      .steps { padding: 4rem 1rem; display: flex; flex-direction: column; align-items: stretch; background: transparent; }
+      .steps::before, .steps-progress { left: 1.5rem; transform: none; }
+      .step { justify-content: flex-start !important; padding: 0 0 0 3.5rem; min-height: 10rem; }
+      .step-num { left: 1.5rem; transform: translate(-50%, -50%); width: 2.8rem; height: 2.8rem; font-size: .7rem; }
+      .step-content { width: 100%; padding: 1.8rem; }
+
+      .eval-head, .gallery-head { padding: 0 1.5rem; margin-bottom: 3rem; }
+      .eval-cards { padding: 0 1.5rem 2rem; }
+      .ec { width: 80vw; padding: 2.5rem; }
+      .gal-item { width: 75vw; }
+
+      .contact { grid-template-columns: 1fr; }
+      .contact-left { padding: 5rem 1.5rem; }
+      .contact-right { padding: 5rem 1.5rem; }
+
+      footer { padding: 4rem 1.5rem; gap: 1.5rem; }
+      .footer-logo { font-size: 2rem; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+      .reveal { opacity: 1; transform: none; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="nav" aria-label="Навигация">
+  <a href="#" class="nav-logo">Elbelgi</a>
+  <ul class="nav-links" role="list">
+    <li><a href="#about">Портной</a></li>
+    <li><a href="#catalog">Услуги</a></li>
+    <li><a href="#fabrics">Ткани</a></li>
+    <li><a href="#process">Процесс</a></li>
+  </ul>
+  <div style="display:flex; align-items:center;">
+    <a href="https://wa.me/77762110020" target="_blank" rel="noopener noreferrer" class="nav-wa" aria-label="WhatsApp">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      <span class="wa-text">Написать</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- MOBILE NAV OVERLAY -->
+<div class="mobile-nav-overlay" id="mobileNav">
+  <a href="#about" class="mobile-link">Портной</a>
+  <a href="#catalog" class="mobile-link">Услуги</a>
+  <a href="#fabrics" class="mobile-link">Ткани</a>
+  <a href="#process" class="mobile-link">Процесс</a>
+</div>
+
+
+<!-- HERO -->
+<section class="hero" aria-label="Главная">
+  <!-- Cinematic background photo -->
+  <img class="hero-photo" src="hero-bg.jpg" alt="" aria-hidden="true">
+  <div class="hero-overlay" aria-hidden="true"></div>
+
+  <div class="hero-left">
+    <p class="hero-eyebrow">Bespoke · MTM · Алматы</p>
+    <h1 class="hero-title">Костюм,<br>сшитый<br>для вас</h1>
+    <span class="hero-title-name">Асет Айманов</span>
+
+    <p class="hero-desc">
+      Ателье индивидуального пошива мужских костюмов.<br>
+      <strong>Ткани из Италии и Дубая.</strong><br>
+      Персональная посадка по фигуре.
+    </p>
+
+    <div class="hero-actions">
+      <a href="https://wa.me/77762110020?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C+%D1%85%D0%BE%D1%87%D1%83+%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F+%D0%BD%D0%B0+%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80%D0%BA%D1%83" target="_blank" rel="noopener noreferrer" class="btn-gold">
+        <span>Записаться на примерку</span>
+      </a>
+      <a href="#catalog" class="btn-text">Услуги</a>
+    </div>
+    <a href="https://2gis.kz/almaty/firm/70000001083789254" target="_blank" rel="noopener noreferrer" class="hero-2gis">
+      <span class="hero-2gis-stars">★★★★★</span>
+      <span class="hero-2gis-text">5.0 · 41 отзыв на 2GIS</span>
+    </a>
+  </div>
+
+  <!-- Vertical editorial text -->
+  <div class="hero-vert" aria-hidden="true">
+    <span>Almaty · Kazakhstan · Since 2017</span>
+  </div>
+
+  <!-- Gold badge -->
+  <div class="hero-badge" aria-hidden="true">
+    <span class="hero-badge-city">Almaty</span>
+    <span class="hero-badge-text">Bespoke<br>Tailor</span>
+  </div>
+
+  <div class="hero-scroll" aria-hidden="true">
+    <span>Scroll</span>
+    <div class="hero-scroll-bar"></div>
+  </div>
+
+  <div class="hero-line" aria-hidden="true"></div>
+</section>
+
+
+<!-- MARQUEE -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <div class="marquee-item">
+      <span class="gold">Bespoke</span><div class="marquee-dot"></div>
+      <span>Made to Measure</span><div class="marquee-dot"></div>
+      <span class="gold">Италия · Дубай</span><div class="marquee-dot"></div>
+      <span>Шерсть · Кашемир · Твид</span><div class="marquee-dot"></div>
+      <span class="gold">Асет Айманов</span><div class="marquee-dot"></div>
+      <span>Шарипова 100, Алматы</span><div class="marquee-dot"></div>
+      <span class="gold">Персональная посадка</span><div class="marquee-dot"></div>
+      <span>Индивидуальный пошив</span><div class="marquee-dot"></div>
+    </div>
+    <div class="marquee-item" aria-hidden="true">
+      <span class="gold">Bespoke</span><div class="marquee-dot"></div>
+      <span>Made to Measure</span><div class="marquee-dot"></div>
+      <span class="gold">Италия · Дубай</span><div class="marquee-dot"></div>
+      <span>Шерсть · Кашемир · Твид</span><div class="marquee-dot"></div>
+      <span class="gold">Асет Айманов</span><div class="marquee-dot"></div>
+      <span>Шарипова 100, Алматы</span><div class="marquee-dot"></div>
+      <span class="gold">Персональная посадка</span><div class="marquee-dot"></div>
+      <span>Индивидуальный пошив</span><div class="marquee-dot"></div>
+    </div>
+  </div>
+</div>
+
+
+<!-- ABOUT -->
+<section class="about" id="about" aria-labelledby="about-h">
+  <!-- Large tailor photo (diagonal clip) -->
+  <div class="about-photo reveal">
+    <div class="about-photo-clip">
+      <img src="Скрины/IMG_1744.jpg" alt="Асет Айманов — портной" />
+    </div>
+  </div>
+
+  <!-- Text content (right side) -->
+  <div class="about-text reveal">
+    <div>
+      <p class="eyebrow">Портной</p>
+      <h2 class="about-title" id="about-h">
+        Мастер, который знает вашу <em>фигуру наизусть</em>
+      </h2>
+    </div>
+  </div>
+
+  <!-- Stats bar (right side, vertical) -->
+  <div class="about-stats reveal reveal-delay-1">
+    <div class="stat-item">
+      <div class="stat-num">50+</div>
+      <div class="stat-label">мерок на костюм</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">70</div>
+      <div class="stat-label">часов ручной работы</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">100%</div>
+      <div class="stat-label">индивидуальный пошив</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">3-4</div>
+      <div class="stat-label">недели процесса</div>
+    </div>
+  </div>
+
+  <!-- Description (below photo) -->
+  <div class="about-desc reveal reveal-delay-2">
+    <p>
+      Асет Айманов — портной с многолетним опытом в индивидуальном пошиве мужских костюмов. Каждый клиент получает не просто одежду — образ, выстроенный под его телосложение, стиль и характер.
+    </p>
+    <p style="margin-top: 1rem;">
+      Работаем только с премиум тканями: Loro Piana, Ermenegildo Zegna, английские твиды и дубайские материалы.
+    </p>
+    <p class="about-sig">Aset Aimanov</p>
+  </div>
+
+</section>
+
+<!-- Quote block (full width, separate) -->
+<div class="about-quote-block reveal reveal-delay-2">
+  <blockquote class="about-quote-text">
+    Хороший костюм — это не то, что на вас надето.<br>Это то, кем вы себя чувствуете.
+  </blockquote>
+</div>
+
+
+<!-- CATALOG -->
+<section class="catalog" id="catalog" aria-labelledby="catalog-h">
+  <div class="catalog-header reveal">
+    <div>
+      <p class="eyebrow">Услуги</p>
+      <h2 class="catalog-h2" id="catalog-h">Что мы<br><em>шьём</em></h2>
+    </div>
+    <p class="catalog-sub">6 позиций</p>
+  </div>
+
+  <div class="cat-grid" role="list">
+
+    <!-- 1 Bespoke — hero -->
+    <article class="cc cc-hero" role="listitem">
+      <div class="cb"></div><div class="cd"></div>
+      <div class="ci">
+        <img src="Скрины/IMG_1744.jpg" alt="Bespoke" style="width:100%;height:100%;object-fit:cover;">
+        <div class="ci-band"></div>
+      </div>
+      <div class="ct">
+        <p class="c-num">01</p>
+        <span class="c-tag">Флагман</span>
+        <h3 class="c-name">Bespoke костюм</h3>
+        <p class="c-desc">Полностью ручная работа. Индивидуальная выкройка, выбор ткани и каждой детали. Несколько примерок для безупречной посадки.</p>
+        <p class="c-duration">— Срок: 4–6 недель</p>
+        <a href="https://wa.me/77762110020?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C+%D1%85%D0%BE%D1%87%D1%83+%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C+%D0%BF%D0%BE%D1%88%D0%B8%D0%B2+Bespoke+%D0%BA%D0%BE%D1%81%D1%82%D1%8E%D0%BC%D0%B0" target="_blank" rel="noopener noreferrer" class="c-link">Обсудить заказ</a>
+      </div>
+    </article>
+
+    <!-- 2 MTM -->
+    <article class="cc cc-side" role="listitem">
+      <div class="cb"></div><div class="cd"></div>
+      <div class="ci">
+        <img src="Скрины/IMG_1745.jpg" alt="MTM" style="width:100%;height:100%;object-fit:cover;">
+        <div class="ci-band"></div>
+      </div>
+      <div class="ct">
+        <p class="c-num">02</p>
+        <span class="c-tag">Популярное</span>
+        <h3 class="c-name">MTM костюм</h3>
+        <p class="c-desc">Made to Measure — по вашим меркам. Быстрее Bespoke, идеальная посадка.</p>
+        <p class="c-duration">— Срок: 2–3 недели</p>
+        <a href="https://wa.me/77762110020?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C+%D1%85%D0%BE%D1%87%D1%83+%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C+MTM+%D0%BA%D0%BE%D1%81%D1%82%D1%8E%D0%BC" target="_blank" rel="noopener noreferrer" class="c-link">Заказать</a>
+      </div>
+    </article>
+
+    <!-- Gold quote -->
+    <div class="cc-accent" aria-hidden="true">
+      <p class="cc-accent-q">"Костюм говорит раньше, чем вы открываете рот"</p>
+      <p class="cc-accent-by">Elbelgi · Алматы</p>
+    </div>
+
+    <!-- 3 Пиджак -->
+    <article class="cc cc-third" role="listitem">
+      <div class="cb"></div><div class="cd"></div>
+      <div class="ci">
+        <img src="Скрины/IMG_1746.jpg" alt="Пиджак" style="width:100%;height:100%;object-fit:cover;">
+        <div class="ci-band"></div>
+      </div>
+      <div class="ct">
+        <p class="c-num">03</p>
+        <h3 class="c-name">Пиджак</h3>
+        <p class="c-desc">Отдельный пиджак под любой случай.</p>
+        <p class="c-duration">— Срок: 2–3 недели</p>
+        <a href="https://wa.me/77762110020?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C+%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82+%D0%BF%D0%BE%D1%88%D0%B8%D0%B2+%D0%BF%D0%B8%D0%B4%D0%B6%D0%B0%D0%BA%D0%B0" target="_blank" rel="noopener noreferrer" class="c-link">Заказать</a>
+      </div>
+    </article>
+
+    <!-- 4 Брюки -->
+    <article class="cc cc-third" role="listitem">
+      <div class="cb"></div><div class="cd"></div>
+      <div class="ci">
+        <img src="Скрины/IMG_1748.jpg" alt="Брюки" style="width:100%;height:100%;object-fit:cover;">
+        <div class="ci-band"></div>
+      </div>
+      <div class="ct">
+        <p class="c-num">04</p>
+        <h3 class="c-name">Брюки</h3>
+        <p class="c-desc">Классические и casual. Посадка по фигуре.</p>
+        <p class="c-duration">— Срок: 2–3 недели</p>
+        <a href="https://wa.me/77762110020?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C+%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82+%D0%BF%D0%BE%D1%88%D0%B8%D0%B2+%D0%B1%D1%80%D1%8E%D0%BA" target="_blank" rel="noopener noreferrer" class="c-link">Заказать</a>
+      </div>
+    </article>
+
+    <!-- 5 Пальто -->
+    <article class="cc cc-half" role="listitem">
+      <div class="cb"></div><div class="cd"></div>
+      <div class="ci">
+        <img src="Скрины/IMG_1749.jpg" alt="Пальто" style="width:100%;height:100%;object-fit:cover;">
+        <div class="ci-band"></div>
+      </div>
+      <div class="ct">
+        <p class="c-num">05</p>
+        <h3 class="c-name">Пальто</h3>
+        <p class="c-desc">Мужское пальто на заказ. Шерсть, кашемир, твид. Классика и contemporary.</p>
+        <p class="c-duration">— Срок: 3–5 недель</p>
+        <a href="https://wa.me/77762110020?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C+%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82+%D0%BF%D0%BE%D1%88%D0%B8%D0%B2+%D0%BF%D0%B0%D0%BB%D1%8C%D1%82%D0%BE" target="_blank" rel="noopener noreferrer" class="c-link">Заказать</a>
+      </div>
+    </article>
+
+    <!-- 6 Жилет -->
+    <article class="cc cc-half" role="listitem">
+      <div class="cb"></div><div class="cd"></div>
+      <div class="ci">
+        <img src="Скрины/IMG_1750.jpg" alt="Жилет" style="width:100%;height:100%;object-fit:cover;">
+        <div class="ci-band"></div>
+      </div>
+      <div class="ct">
+        <p class="c-num">06</p>
+        <h3 class="c-name">Жилет</h3>
+        <p class="c-desc">Как часть тройки или отдельно. Любые ткани и подклад.</p>
+        <p class="c-duration">— Срок: 2–3 недели</p>
+        <a href="https://wa.me/77762110020?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C+%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82+%D0%BF%D0%BE%D1%88%D0%B8%D0%B2+%D0%B6%D0%B8%D0%BB%D0%B5%D1%82%D0%B0" target="_blank" rel="noopener noreferrer" class="c-link">Заказать</a>
+      </div>
+    </article>
+
+    <!-- CTA wide -->
+    <div class="cc-cta reveal">
+      <p class="cc-cta-text">Не нашли то, что искали?<br>Расскажите — сошьём под вас.</p>
+      <a href="https://wa.me/77762110020" target="_blank" rel="noopener noreferrer" class="c-link" style="flex-shrink:0; font-size:.58rem; color:var(--gold);">Написать нам</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- TAILOR STORY (PINNED GSAP SECTION) -->
+<section class="tailor-story" id="tailorStory" aria-label="Процесс пошива">
+  
+  <div class="ts-visual" id="ts-vis-1">
+    <svg class="ts-chalk-svg" viewBox="0 0 1000 600" preserveAspectRatio="xMidYMid slice">
+      <path class="ts-chalk-line" d="M300 0 L300 600 M700 0 L700 600 M200 150 L800 150 M250 300 L750 300 M500 0 L500 600" stroke="rgba(255,255,255,0.2)" stroke-dasharray="10 10" fill="none"/>
+      <path class="ts-chalk-solid" d="M400 100 Q 500 150 450 400 L 550 400 Q 500 150 600 100" />
+      <path class="ts-chalk-solid" d="M500 150 L 500 400" />
+      <circle cx="500" cy="275" r="150" class="ts-chalk-solid" />
+    </svg>
+  </div>
+
+  <div class="ts-visual" id="ts-vis-2" style="opacity: 0;">
+    <div class="ts-fabric">
+      <div class="ts-fab-half ts-fab-left"></div>
+      <div class="ts-fab-half ts-fab-right"></div>
+    </div>
+  </div>
+
+  <div class="ts-visual" id="ts-vis-3" style="opacity: 0;">
+    <div style="width: 600px; height: 200px; max-width: 90vw; position: relative;">
+      <div id="ts-thread-mask" style="position: absolute; top: 0; left: 0; height: 100%; width: 0%; overflow: hidden;">
+        <svg class="ts-thread-svg" viewBox="0 0 600 200" preserveAspectRatio="none" style="width: 600px; opacity: 0.5;">
+          <path d="M0 100 Q 150 0 300 100 T 600 100" stroke="var(--gold)" stroke-width="3" stroke-dasharray="10 10" fill="none" />
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <div class="ts-step" id="ts-step-1">
+    <h3 class="ts-title">50+ мерок</h3>
+    <p class="ts-desc">Каждый Bespoke-костюм начинается с архитектуры вашего тела.</p>
+  </div>
+  
+  <div class="ts-step" id="ts-step-2">
+    <h3 class="ts-title">Точный раскрой</h3>
+    <p class="ts-desc">Английские ножницы и персональная выкройка. Ткань ложится безупречно.</p>
+  </div>
+  
+  <div class="ts-step" id="ts-step-3">
+    <h3 class="ts-title">70 часов стежков</h3>
+    <p class="ts-desc">Ручная работа — от бортовки до петель. Костюм дышит и живёт вместе с вами.</p>
+  </div>
+</section>
+
+<!-- FABRICS -->
+<section class="fabrics" id="fabrics" aria-labelledby="fabrics-h">
+  <div class="swatch-grid reveal" aria-hidden="true">
+    <!-- Swatch 1: Small (Италия - Шерсть) -->
+    <div class="swatch swatch-1">
+      <div class="swatch-bg sw-1"></div>
+      <div class="swatch-overlay">
+        <span class="swatch-country">🇮🇹 Италия</span>
+        <span class="swatch-label-name">Шерсть chalk stripe</span>
+      </div>
+    </div>
+
+    <!-- Swatch 2: Large (Италия - Твид) — tall & wide -->
+    <div class="swatch swatch-2">
+      <div class="swatch-bg sw-2"></div>
+      <div class="swatch-overlay">
+        <span class="swatch-country">🇮🇹 Италия</span>
+        <span class="swatch-label-name">Шерсть pinstripe</span>
+      </div>
+    </div>
+
+    <!-- Swatch 3: Small (Англия/Дубай - Твид) -->
+    <div class="swatch swatch-3">
+      <div class="swatch-bg sw-3"></div>
+      <div class="swatch-overlay">
+        <span class="swatch-country">🌍 Англия · Дубай</span>
+        <span class="swatch-label-name">Твид herringbone</span>
+      </div>
+    </div>
+
+    <!-- Swatch 4: Small (Италия - Кашемир) -->
+    <div class="swatch swatch-4">
+      <div class="swatch-bg sw-4"></div>
+      <div class="swatch-overlay">
+        <span class="swatch-country">🇮🇹 Италия</span>
+        <span class="swatch-label-name">Кашемир</span>
+      </div>
+    </div>
+
+    <!-- Swatch 5: Large wide (Premium selection) — bottom full width -->
+    <div class="swatch swatch-5">
+      <div class="swatch-bg sw-5"></div>
+      <div class="swatch-overlay">
+        <span class="swatch-premium">✨ ПРЕМИУМ ВЫБОР</span>
+        <span class="swatch-label-name">Loro Piana & Ermenegildo Zegna</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="reveal reveal-delay-2">
+    <p class="eyebrow">Материалы</p>
+    <h2 class="fabrics-title" id="fabrics-h">
+      Ткани из<br><em>Италии</em><br>и Дубая
+    </h2>
+    <p class="fabrics-body">
+      Мы работаем только с проверенными поставщиками. Итальянская шерсть Loro Piana и Ermenegildo Zegna, английские твиды, летние льны и хлопки из Дубая.<br><br>
+      Каждый клиент лично выбирает ткань — мы показываем образцы и рассказываем, как материал сядет по фигуре.
+    </p>
+  </div>
+</section>
+
+
+<div class="sec-divider" aria-hidden="true"></div>
+
+<!-- PROCESS -->
+<section class="process" id="process" aria-labelledby="process-h">
+  <div class="process-head" style="margin-bottom: 6rem;">
+    <p class="eyebrow reveal">Как мы работаем</p>
+    <h2 class="process-h2 reveal" id="process-h">
+      От встречи до <em>готового костюма</em>
+    </h2>
+    <p class="process-sub reveal reveal-delay-1">
+      Прозрачный путь от первой консультации до идеальной посадки. Каждый этап посвящен вашему комфорту и стилю.
+    </p>
+  </div>
+
+  <div class="steps" role="list">
+    <!-- Step 1: ОГРОМНЫЙ (full width, consult with story) -->
+    <div class="step step-1" role="listitem">
+      <div class="step-num step-num-1">01</div>
+      <div class="step-content step-content-1">
+        <h3 class="step-name">Консультация</h3>
+        <p class="step-desc">Очно или в WhatsApp. Обсуждаем стиль, повод и бюджет будущей вещи. Это начало вашей истории в ELBELGI.</p>
+      </div>
+    </div>
+
+    <!-- Step 2: Средний (60% width, right side) -->
+    <div class="step step-2" role="listitem">
+      <div class="step-num step-num-2">02</div>
+      <div class="step-content step-content-2">
+        <h3 class="step-name">Выбор ткани</h3>
+        <p class="step-desc">Loro Piana, Zegna, английские твиды. Прикасаетесь к каждому образцу.</p>
+      </div>
+    </div>
+
+    <!-- Step 3: Маленький (40% width, left side) -->
+    <div class="step step-3" role="listitem">
+      <div class="step-num step-num-3">03</div>
+      <div class="step-content step-content-3">
+        <p class="step-big-number">50+</p>
+        <h3 class="step-name">Мерок</h3>
+        <p class="step-desc">Каждая деталь вашего тела учтена.</p>
+      </div>
+    </div>
+
+    <!-- Step 4: Средний-большой (70% width, right side) -->
+    <div class="step step-4" role="listitem">
+      <div class="step-num step-num-4">04</div>
+      <div class="step-content step-content-4">
+        <h3 class="step-name">Примерки и финал</h3>
+        <p class="step-desc">1–2 примерки для безупречной посадки. Финальный контроль качества. Ваш костюм готов.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<div class="sec-divider" aria-hidden="true"></div>
+
+<!-- EVALUATIONS -->
+<section class="evaluations" aria-labelledby="eval-h">
+  <div class="eval-head reveal">
+    <p class="eyebrow">Отзывы</p>
+    <h2 class="section-title" id="eval-h" style="font-family:var(--serif);font-size:clamp(3.5rem,7vw,8rem);font-weight:300;line-height:.9;color:var(--white);">Что говорят<br><em>клиенты</em></h2>
+  </div>
+  <a href="https://2gis.kz/almaty/firm/70000001083789254" target="_blank" rel="noopener noreferrer" class="eval-2gis reveal reveal-delay-1">
+    <span class="eval-2gis-stars">★★★★★</span>
+    <span class="eval-2gis-score">5.0 из 5</span>
+    <span class="eval-2gis-sep">·</span>
+    <span class="eval-2gis-count">41 отзыв</span>
+    <span class="eval-2gis-src">на 2GIS →</span>
+  </a>
+  <div class="eval-cards reveal reveal-delay-2" role="list">
+    <div class="ec" role="listitem">
+      <p class="ec-q">"Первая примерка и сразу идеальная посадка. Ткань Loro Piana выглядит и ощущается великолепно."</p>
+      <p class="ec-name">Алибек Р.</p>
+    </div>
+    <div class="ec" role="listitem">
+      <p class="ec-q">"Профессионализм Асета чувствуется в каждой детали. От первой встречи до готового костюма."</p>
+      <p class="ec-name">Тимур К.</p>
+    </div>
+    <div class="ec" role="listitem">
+      <p class="ec-q">"Пошил здесь смокинг на свадьбу. Однозначно лучшее ателье индивидуального пошива в Алматы."</p>
+      <p class="ec-name">Данияр С.</p>
+    </div>
+  </div>
+</section>
+
+<div class="sec-divider" aria-hidden="true"></div>
+
+<!-- GALLERY -->
+<section class="gallery" aria-labelledby="gal-h">
+  <div class="gallery-head reveal">
+    <p class="eyebrow">Портфолио</p>
+    <h2 class="section-title" id="gal-h" style="font-family:var(--serif);font-size:clamp(3.5rem,7vw,8rem);font-weight:300;line-height:.9;color:var(--white);">Готовые<br><em>работы</em></h2>
+  </div>
+  <div class="gal-scroll reveal reveal-delay-2" role="list">
+    <div class="gal-item" role="listitem"><img src="Скрины/IMG_1752.jpg" alt="Bespoke Suit Detail" style="width:100%;height:100%;object-fit:cover;"></div>
+    <div class="gal-item" role="listitem"><img src="Скрины/IMG_1753.jpg" alt="Tailoring Process" style="width:100%;height:100%;object-fit:cover;"></div>
+    <div class="gal-item" role="listitem"><img src="Скрины/IMG_1744.jpg" alt="Luxury Fabric" style="width:100%;height:100%;object-fit:cover;"></div>
+    <div class="gal-item" role="listitem"><img src="Скрины/IMG_1745.jpg" alt="Final Fitting" style="width:100%;height:100%;object-fit:cover;"></div>
+    <div class="gal-item" role="listitem"><img src="Скрины/IMG_1746.jpg" alt="Master at work" style="width:100%;height:100%;object-fit:cover;"></div>
+  </div>
+</section>
+
+<div class="sec-divider" aria-hidden="true"></div>
+
+<!-- FAQ -->
+<section class="faq" id="faq" aria-labelledby="faq-h">
+  <div class="faq-head reveal">
+    <p class="eyebrow">Вопросы</p>
+    <h2 class="section-title" id="faq-h" style="font-family:var(--serif);font-size:clamp(3.5rem,7vw,8rem);font-weight:300;line-height:.9;color:var(--white);">Часто<br><em>спрашивают</em></h2>
+  </div>
+  <div class="faq-list reveal reveal-delay-2">
+
+    <details class="faq-item">
+      <summary class="faq-q">Как проходит первая встреча?</summary>
+      <p class="faq-a">Первая консультация занимает около 30 минут и проходит в ателье на Шарипова 100. Обсуждаем повод, стиль, предпочтения по ткани. Никаких обязательств — просто разговор.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary class="faq-q">Сколько примерок нужно?</summary>
+      <p class="faq-a">Для MTM — 1–2 примерки. Для Bespoke — 2–3 примерки, чтобы добиться безупречной посадки. Каждая примерка — шаг к идеальному результату.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary class="faq-q">Работаете ли с нестандартными фигурами?</summary>
+      <p class="faq-a">Да, это как раз наша специализация. Индивидуальный пошив решает то, что готовая одежда решить не может — асимметрия плеч, нестандартная длина рук, особенности осанки.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary class="faq-q">Какие ткани используете?</summary>
+      <p class="faq-a">Работаем с итальянскими мануфактурами: Loro Piana, Ermenegildo Zegna, Vitale Barberis Canonico. Также привозим ткани из Дубая. Шерсть, кашемир, лён, твид — под любой сезон и случай.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary class="faq-q">Есть ли предоплата?</summary>
+      <p class="faq-a">Да, при оформлении заказа берётся предоплата. Размер обсуждается индивидуально в зависимости от выбранных материалов и типа изделия.</p>
+    </details>
+
+  </div>
+</section>
+
+<div class="sec-divider" aria-hidden="true"></div>
+
+<!-- CONTACT -->
+<section class="contact" id="contact" aria-labelledby="contact-h">
+  <div class="contact-left reveal">
+    <h2 class="contact-h2" id="contact-h">
+      Запи<br>шитесь<br><em>сейчас</em>
+    </h2>
+    <div class="contact-addr">
+      <p>Шарипова 100<br>Алматы, Казахстан</p>
+      <p class="contact-hours">10:00 – 22:00, ежедневно</p>
+    </div>
+  </div>
+
+  <div class="contact-right reveal reveal-delay-2">
+    <div>
+      <div style="margin-bottom:2.5rem">
+        <p class="c-block-label">WhatsApp / Telegram</p>
+        <p class="c-block-val"><a href="https://wa.me/77762110020?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C+%D1%85%D0%BE%D1%87%D1%83+%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F+%D0%BD%D0%B0+%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80%D0%BA%D1%83" target="_blank" rel="noopener noreferrer">+7 776 211 00 20</a></p>
+        <p class="c-block-hint">Пишите — ответим быстро</p>
+      </div>
+      <div style="margin-bottom:2.5rem">
+        <p class="c-block-label">Instagram</p>
+        <p class="c-block-val"><a href="https://www.instagram.com/elbelgi.qz" target="_blank" rel="noopener noreferrer">@elbelgi.qz</a></p>
+        <p class="c-block-hint">Работы и примеры в ленте</p>
+      </div>
+      <div style="margin-bottom:2.5rem">
+        <p class="c-block-label">Email</p>
+        <p class="c-block-val"><a href="mailto:aimanov97@gmail.com">aimanov97@gmail.com</a></p>
+        <p class="c-block-hint">Для корпоративных запросов</p>
+      </div>
+      <div>
+        <p class="c-block-label">Адрес</p>
+        <p class="c-block-val">Шарипова 100, Алматы</p>
+        <p class="c-block-hint">По записи · 10:00–22:00 ежедневно</p>
+      </div>
+    </div>
+
+    <div style="display:flex;flex-direction:column;gap:1rem;align-items:flex-start">
+      <a href="https://wa.me/77762110020?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C+%D1%85%D0%BE%D1%87%D1%83+%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F+%D0%BD%D0%B0+%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80%D0%BA%D1%83" target="_blank" rel="noopener noreferrer" class="btn-wa">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        <span>Написать в WhatsApp</span>
+      </a>
+      <a href="https://t.me/+77762110020" target="_blank" rel="noopener noreferrer" class="btn-tg">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.447 1.394c-.16.16-.295.295-.605.295l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.12l-6.871 4.326-2.962-.924c-.643-.204-.657-.643.136-.953l11.57-4.461c.537-.194 1.006.131.833.941z"/></svg>
+        <span>Написать в Telegram</span>
+      </a>
+      <a href="https://www.instagram.com/elbelgi.qz" target="_blank" rel="noopener noreferrer" class="link-ig">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.5"/><circle cx="17.5" cy="6.5" r=".5" fill="currentColor" stroke="none"/></svg>
+        Смотреть работы в Instagram
+      </a>
+    </div>
+  </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+  <span class="footer-logo">Elbelgi</span>
+  <span class="footer-copy">© 2025 · Bespoke Tailor · Almaty, Kazakhstan</span>
+</footer>
+
+
+<!-- Floating WhatsApp button -->
+<a href="https://wa.me/77762110020?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C+%D1%85%D0%BE%D1%87%D1%83+%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F+%D0%BD%D0%B0+%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80%D0%BA%D1%83"
+   target="_blank" rel="noopener noreferrer"
+   class="float-wa" aria-label="Написать в WhatsApp" id="floatWa">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  <span class="float-wa-text">Написать</span>
+</a>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+<script>
+  // GSAP Animations
+  gsap.registerPlugin(ScrollTrigger);
+
+  // 1. Tailor Story (Pinned Sequence) - ENHANCED with background transitions
+  const tsTl = gsap.timeline({
+    scrollTrigger: {
+      trigger: '#tailorStory',
+      start: "top top",
+      end: "+=3500", // The user scrolls 3500px down to complete animation
+      scrub: 1,
+      pin: true
+    }
+  });
+
+  // STEP 1: CHALK
+  tsTl.to('.tailor-story', { background: 'rgba(196,162,74,.06)', duration: 0.5 }, 0)
+      .to('#ts-step-1', { opacity: 1, yPercent: -10, filter: 'blur(0px)', duration: 0.5 }, 0)
+      .to('.ts-chalk-solid', { strokeDashoffset: 0, duration: 1.5 }, "<")
+      .to('#ts-step-1', { opacity: 0, yPercent: -20, filter: 'blur(3px)', duration: 0.5 }, "+=0.5")
+      .to('#ts-vis-1', { opacity: 0, duration: 0.5 }, "<")
+
+  // STEP 2: SCISSORS / FABRIC
+      .to('.tailor-story', { background: 'rgba(100,150,200,.04)', duration: 0.5 }, "<")
+      .to('#ts-vis-2', { opacity: 1, duration: 0 }, "<") // show right before animating
+      .to('#ts-step-2', { opacity: 1, yPercent: -10, filter: 'blur(0px)', duration: 0.5 })
+      .to('.ts-fab-left', { x: -30, rotation: -5, duration: 1 }, "<")
+      .to('.ts-fab-right', { x: 30, rotation: 5, duration: 1 }, "<")
+      .to('#ts-step-2', { opacity: 0, yPercent: -20, filter: 'blur(3px)', duration: 0.5 }, "+=0.5")
+      .to('#ts-vis-2', { opacity: 0, duration: 0.5 }, "<")
+
+  // STEP 3: STITCHING
+      .to('.tailor-story', { background: 'rgba(196,162,74,.08)', duration: 0.5 }, "<")
+      .to('#ts-vis-3', { opacity: 1, duration: 0 }, "<")
+      .to('#ts-step-3', { opacity: 1, yPercent: -10, filter: 'blur(0px)', duration: 0.5 })
+      .to('#ts-thread-mask', { width: "100%", duration: 1.5 }, "<")
+      .to({}, { duration: 0.5 }); // buffer space at the end
+
+  const mm = gsap.matchMedia();
+  mm.add("(min-width: 769px)", () => {
+    // 2. Parallax fading on fabric swatches
+    gsap.fromTo('.swatch', 
+      { y: 60, opacity: 0 },
+      { 
+        y: 0, opacity: 1, stagger: 0.1, duration: 1, ease: 'power2.out',
+        scrollTrigger: {
+          trigger: '.fabrics',
+          start: "top 75%"
+        }
+      }
+    );
+
+    // 3. Process Section - Horizontal Pinned Scroll
+    const processSection = document.querySelector('.process');
+    const stepsContainer = document.querySelector('.steps');
+    let getScrollAmount = () => stepsContainer.scrollWidth - window.innerWidth;
+    
+    gsap.to(stepsContainer, {
+      x: () => -getScrollAmount(),
+      ease: "none",
+      scrollTrigger: {
+        trigger: processSection,
+        pin: true,
+        scrub: 1,
+        end: () => `+=${getScrollAmount()}`
+      }
+    });
+  });
+
+  // 4. Hero Mouse Parallax — photo subtle parallax
+  const heroPhoto = document.querySelector('.hero-photo');
+
+  document.addEventListener('mousemove', (e) => {
+    if (window.innerWidth <= 768) return;
+    const x = (e.clientX / window.innerWidth - 0.5) * 2;
+    const y = (e.clientY / window.innerHeight - 0.5) * 2;
+    if (heroPhoto) gsap.to(heroPhoto, { x: x * 12, y: y * 8, duration: 1.5, ease: 'power2.out' });
+  });
+
+  // 1 & 4. Gallery & Reviews Stagger
+  gsap.from('.ec', {
+    y: 50, opacity: 0, duration: 1, stagger: 0.2,
+    scrollTrigger: { trigger: '.eval-cards', start: "top 80%" }
+  });
+  
+  gsap.from('.gal-item', {
+    scale: 0.9, opacity: 0, duration: 1, stagger: 0.15,
+    scrollTrigger: { trigger: '.gal-scroll', start: "top 85%" }
+  });
+
+  // 6. NEW: Process Progress Path
+  const stepsWrap = document.querySelector('.steps');
+  const progLine = document.querySelector('.steps-progress');
+  const allSteps = document.querySelectorAll('.step');
+
+  gsap.to(progLine, {
+    height: '100%',
+    ease: 'none',
+    scrollTrigger: {
+      trigger: stepsWrap,
+      start: 'top 60%',
+      end: 'bottom 80%',
+      scrub: 0.5
+    }
+  });
+
+  allSteps.forEach((step, idx) => {
+    // Add active class on scroll
+    gsap.to(step, {
+      scrollTrigger: {
+        trigger: step,
+        start: 'top 70%',
+        onEnter: () => step.classList.add('active'),
+        onLeaveBack: () => step.classList.remove('active')
+      }
+    });
+
+    // Rotate the step number when active
+    const stepNum = step.querySelector('.step-num');
+    if (stepNum) {
+      gsap.to(stepNum, {
+        rotation: 360,
+        duration: 4,
+        repeat: -1,
+        ease: 'none',
+        scrollTrigger: {
+          trigger: step,
+          start: 'top 70%',
+          onEnter: () => {
+            // Start rotation when step becomes active
+            gsap.to(stepNum, { rotation: 360, duration: 4, repeat: -1, ease: 'none' });
+          }
+        }
+      });
+    }
+  });
+
+  // 5. Footer Reveal CSS Parallax
+  gsap.from('footer', {
+    yPercent: -60,
+    ease: "none",
+    scrollTrigger: {
+      trigger: 'footer',
+      start: "top bottom",
+      end: "bottom bottom",
+      scrub: true
+    }
+  });
+
+  // Mobile Menu
+  const menuToggle = document.getElementById('menuToggle');
+  const mobileNav = document.getElementById('mobileNav');
+  const mobileLinks = document.querySelectorAll('.mobile-link');
+  let menuOpen = false;
+
+  function toggleMenu() {
+    menuOpen = !menuOpen;
+    menuToggle.classList.toggle('open', menuOpen);
+    mobileNav.classList.toggle('open', menuOpen);
+    document.body.style.overflow = menuOpen ? 'hidden' : '';
+  }
+
+  if (menuToggle) {
+    menuToggle.addEventListener('click', toggleMenu);
+    mobileLinks.forEach(link => link.addEventListener('click', toggleMenu));
+  }
+
+  // Nav scroll effect
+  const nav = document.getElementById('nav');
+  window.addEventListener('scroll', () => {
+    nav.classList.toggle('scrolled', window.scrollY > 60);
+  }, { passive: true });
+
+  // Scroll reveal
+  const reveals = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); }
+    });
+  }, { threshold: .12 });
+  reveals.forEach(el => io.observe(el));
+
+  // Count-up animation
+  const counters = document.querySelectorAll('[data-count]');
+  const countIO = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (!e.isIntersecting) return;
+      const el = e.target;
+      const target = +el.dataset.count;
+      const dur = 1200;
+      const step = target / (dur / 16);
+      let cur = 0;
+      const timer = setInterval(() => {
+        cur = Math.min(cur + step, target);
+        el.textContent = Math.floor(cur);
+        if (cur >= target) clearInterval(timer);
+      }, 16);
+      countIO.unobserve(el);
+    });
+  }, { threshold: .5 });
+  counters.forEach(el => countIO.observe(el));
+
+  // Floating WhatsApp button — show after 300px scroll
+  const floatWa = document.getElementById('floatWa');
+  if (floatWa) {
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 300) floatWa.classList.add('visible');
+      else floatWa.classList.remove('visible');
+    }, { passive: true });
+  }
+</script>
+
+</body>
+</html>
