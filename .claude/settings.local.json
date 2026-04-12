@@ -13,7 +13,9 @@
       "Bash(python3 /Users/tammat/.claude/skills/ui-ux-pro-max/scripts/search.py \"luxury editorial fashion\" --domain style)",
       "Bash(python3 /Users/tammat/.claude/skills/ui-ux-pro-max/scripts/search.py \"bespoke men suits tailor luxury menswear MTM\" --design-system -p \"Elbelgi Bespoke\")",
       "mcp__magic__21st_magic_component_inspiration",
-      "mcp__Claude_Preview__preview_start"
+      "mcp__Claude_Preview__preview_start",
+      "Bash(git -C /Users/tammat/Documents/elbelgi.qz add -A)",
+      "Bash(git -C /Users/tammat/Documents/elbelgi.qz commit -m 'Fix broken word wrapping in contact section:*)"
     ]
   }
 }
